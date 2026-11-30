@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T15:28:44Z",
+ "generated": "2026-11-30T19:02:09Z",
  "categories": {
   "ML": "Machine Learning",
   "CV": "Computer Vision & Graphics",
@@ -16364,14 +16364,14 @@
      "label": "Abstract · Submissions form & conflicts / paper deadline (upload deadline Jan 29)",
      "utc": "2027-01-21T22:00:00Z",
      "original": "2027-01-21 22:00:00 UTC+0",
-     "status": "unverified"
+     "status": "verified"
     },
     {
      "type": "paper",
      "label": "Submissions form & conflicts / paper deadline (upload deadline Jan 29)",
      "utc": "2027-01-28T22:00:00Z",
      "original": "2027-01-28 22:00:00 UTC+0",
-     "status": "unverified"
+     "status": "verified"
     }
    ],
    "source": "ccfddl",
