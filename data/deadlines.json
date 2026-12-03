@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T02:12:03Z",
+ "generated": "2026-12-03T07:05:20Z",
  "categories": {
   "ML": "Machine Learning",
   "CV": "Computer Vision & Graphics",
@@ -699,7 +699,7 @@
      "label": "AAAI fast track; eligible AAAI-27 Main Technical Track resubmissions only",
      "utc": "2026-12-12T11:59:59Z",
      "original": "2026-12-11 23:59:59 AoE",
-     "status": "verified"
+     "status": "unreachable"
     }
    ],
    "source": "ccfddl",
@@ -4118,7 +4118,7 @@
      "label": "Paper submission",
      "utc": "2026-12-06T11:59:59Z",
      "original": "2026-12-05 23:59:59 AoE",
-     "status": "verified"
+     "status": "unverified"
     }
    ],
    "source": "ccfddl",
@@ -13700,14 +13700,29 @@
     "CV"
    ],
    "link": "https://conferences.miccai.org/2027/en/",
-   "date": "September 26 - October 1, 2027",
+   "date": "September 28-30, 2027",
    "place": "Auckland, New Zealand",
    "ranks": {
     "CCF": "B",
     "CORE": "A",
     "THCPL": "B"
    },
-   "deadlines": [],
+   "deadlines": [
+    {
+     "type": "abstract",
+     "label": "Abstract",
+     "utc": "2027-02-12T07:59:59Z",
+     "original": "2027-02-11 23:59:59 PT",
+     "status": "verified"
+    },
+    {
+     "type": "paper",
+     "label": "Paper submission",
+     "utc": "2027-02-26T07:59:59Z",
+     "original": "2027-02-25 23:59:59 PT",
+     "status": "verified"
+    }
+   ],
    "source": "ccfddl",
    "sources": [
     "ccfddl"
