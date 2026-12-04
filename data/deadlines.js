@@ -1,5 +1,5 @@
 window.DEADLINES = {
- "generated": "2026-12-03T07:05:20Z",
+ "generated": "2026-12-04T14:44:34Z",
  "categories": {
   "ML": "Machine Learning",
   "CV": "Computer Vision & Graphics",
@@ -699,7 +699,7 @@ window.DEADLINES = {
      "label": "AAAI fast track; eligible AAAI-27 Main Technical Track resubmissions only",
      "utc": "2026-12-12T11:59:59Z",
      "original": "2026-12-11 23:59:59 AoE",
-     "status": "unreachable"
+     "status": "verified"
     }
    ],
    "source": "ccfddl",
@@ -4116,9 +4116,9 @@ window.DEADLINES = {
     {
      "type": "paper",
      "label": "Paper submission",
-     "utc": "2026-12-06T11:59:59Z",
-     "original": "2026-12-05 23:59:59 AoE",
-     "status": "unverified"
+     "utc": "2026-12-13T11:59:59Z",
+     "original": "2026-12-12 23:59:59 AoE",
+     "status": "verified"
     }
    ],
    "source": "ccfddl",
@@ -4927,7 +4927,7 @@ window.DEADLINES = {
      "label": "Paper submission",
      "utc": "2027-04-15T11:59:59Z",
      "original": "2027-04-14 23:59:59 AoE",
-     "status": "verified"
+     "status": "unverified"
     }
    ],
    "source": "ccfddl",
