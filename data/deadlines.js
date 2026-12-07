@@ -1,5 +1,5 @@
 window.DEADLINES = {
- "generated": "2026-12-06T15:35:31Z",
+ "generated": "2026-12-07T19:08:08Z",
  "categories": {
   "ML": "Machine Learning",
   "CV": "Computer Vision & Graphics",
@@ -4692,7 +4692,7 @@ window.DEADLINES = {
     "NLP"
    ],
    "link": "https://2027.eacl.org/",
-   "date": "March 9-14, 2027",
+   "date": "March 10-12, 2027",
    "place": "Athens, Greece",
    "ranks": {
     "CORE": "A"
@@ -4923,11 +4923,18 @@ window.DEADLINES = {
    },
    "deadlines": [
     {
+     "type": "abstract",
+     "label": "Abstract · Main track; phase 1 notification June 11; author response June 26-30.",
+     "utc": "2027-04-27T11:59:59Z",
+     "original": "2027-04-26 23:59:59 AoE",
+     "status": "verified"
+    },
+    {
      "type": "paper",
-     "label": "Paper submission",
-     "utc": "2027-04-15T11:59:59Z",
-     "original": "2027-04-14 23:59:59 AoE",
-     "status": "unverified"
+     "label": "Main track; phase 1 notification June 11; author response June 26-30.",
+     "utc": "2027-05-01T11:59:59Z",
+     "original": "2027-04-30 23:59:59 AoE",
+     "status": "verified"
     }
    ],
    "source": "ccfddl",
@@ -13898,7 +13905,7 @@ window.DEADLINES = {
     "ML"
    ],
    "link": "https://mlsys.org/",
-   "date": "June 21-25, 2027",
+   "date": "June 22-24, 2027",
    "place": "Bellevue, Washington, USA",
    "ranks": {},
    "deadlines": [
