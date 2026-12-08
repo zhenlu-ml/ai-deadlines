@@ -1,5 +1,5 @@
 window.DEADLINES = {
- "generated": "2026-12-07T19:08:08Z",
+ "generated": "2026-12-08T18:13:03Z",
  "categories": {
   "ML": "Machine Learning",
   "CV": "Computer Vision & Graphics",
@@ -14596,8 +14596,7 @@ window.DEADLINES = {
      "type": "paper",
      "label": "Paper submission",
      "utc": "2026-12-05T11:59:59Z",
-     "original": "2026-12-04 23:59:59 AoE",
-     "status": "verified"
+     "original": "2026-12-04 23:59:59 AoE"
     }
    ],
    "source": "ccfddl",
@@ -15689,8 +15688,7 @@ window.DEADLINES = {
      "type": "paper",
      "label": "Stage 1: initial 6-page extended abstract submission",
      "utc": "2026-12-05T11:59:59Z",
-     "original": "2026-12-04 23:59:59 AoE",
-     "status": "verified"
+     "original": "2026-12-04 23:59:59 AoE"
     }
    ],
    "source": "ccfddl",
