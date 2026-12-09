@@ -1,5 +1,5 @@
 window.DEADLINES = {
- "generated": "2026-12-08T18:13:03Z",
+ "generated": "2026-12-09T20:46:34Z",
  "categories": {
   "ML": "Machine Learning",
   "CV": "Computer Vision & Graphics",
