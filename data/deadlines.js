@@ -1,5 +1,5 @@
 window.DEADLINES = {
- "generated": "2026-12-09T20:46:34Z",
+ "generated": "2026-12-10T22:31:23Z",
  "categories": {
   "ML": "Machine Learning",
   "CV": "Computer Vision & Graphics",
@@ -11299,9 +11299,9 @@ window.DEADLINES = {
     {
      "type": "paper",
      "label": "Paper submission",
-     "utc": "2027-04-11T11:59:59Z",
-     "original": "2027-04-10 23:59:59 AoE",
-     "status": "unverified"
+     "utc": "2027-04-10T11:59:59Z",
+     "original": "2027-04-09 23:59:59 AoE",
+     "status": "verified"
     }
    ],
    "source": "ccfddl",
