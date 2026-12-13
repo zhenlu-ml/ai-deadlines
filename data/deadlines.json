@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T22:00:36Z",
+ "generated": "2026-12-13T21:25:16Z",
  "categories": {
   "ML": "Machine Learning",
   "CV": "Computer Vision & Graphics",
@@ -17089,6 +17089,31 @@
    "sources": [
     "ccfddl",
     "huggingface"
+   ],
+   "conflict": false,
+   "note": null
+  },
+  {
+   "id": "uai2027",
+   "key": "uai",
+   "title": "UAI",
+   "year": 2027,
+   "full_name": "Conference on Uncertainty in Artificial Intelligence",
+   "subs": [
+    "ML"
+   ],
+   "link": "https://www.auai.org/uai2027/",
+   "date": "August 17-19, 2027",
+   "place": "Toronto, Canada",
+   "ranks": {
+    "CCF": "B",
+    "CORE": "A",
+    "THCPL": "B"
+   },
+   "deadlines": [],
+   "source": "ccfddl",
+   "sources": [
+    "ccfddl"
    ],
    "conflict": false,
    "note": null
