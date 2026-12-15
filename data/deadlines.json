@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T21:25:16Z",
+ "generated": "2026-12-15T01:28:22Z",
  "categories": {
   "ML": "Machine Learning",
   "CV": "Computer Vision & Graphics",
@@ -5607,7 +5607,22 @@
     "CCF": "B",
     "CORE": "A"
    },
-   "deadlines": [],
+   "deadlines": [
+    {
+     "type": "abstract",
+     "label": "Abstract · Research track",
+     "utc": "2027-03-06T11:59:59Z",
+     "original": "2027-03-05 23:59:59 AoE",
+     "status": "unverified"
+    },
+    {
+     "type": "paper",
+     "label": "Research track",
+     "utc": "2027-03-13T11:59:59Z",
+     "original": "2027-03-12 23:59:59 AoE",
+     "status": "unverified"
+    }
+   ],
    "source": "ccfddl",
    "sources": [
     "ccfddl"
@@ -6066,8 +6081,7 @@
      "type": "abstract",
      "label": "Abstract · Research track; rebuttal period January 26-29, 2027",
      "utc": "2026-12-11T11:59:59Z",
-     "original": "2026-12-10 23:59:59 AoE",
-     "status": "unverified"
+     "original": "2026-12-10 23:59:59 AoE"
     },
     {
      "type": "paper",
@@ -7264,7 +7278,15 @@
     "CCF": "C",
     "CORE": "C"
    },
-   "deadlines": [],
+   "deadlines": [
+    {
+     "type": "paper",
+     "label": "Paper submission",
+     "utc": "2027-03-17T11:59:59Z",
+     "original": "2027-03-16 23:59:59 AoE",
+     "status": "verified"
+    }
+   ],
    "source": "ccfddl",
    "sources": [
     "ccfddl"
@@ -15428,7 +15450,22 @@
     "CORE": "A",
     "THCPL": "B"
    },
-   "deadlines": [],
+   "deadlines": [
+    {
+     "type": "abstract",
+     "label": "Abstract",
+     "utc": "2027-04-02T11:59:59Z",
+     "original": "2027-04-01 23:59:59 AoE",
+     "status": "verified"
+    },
+    {
+     "type": "paper",
+     "label": "Paper submission",
+     "utc": "2027-04-09T11:59:59Z",
+     "original": "2027-04-08 23:59:59 AoE",
+     "status": "verified"
+    }
+   ],
    "source": "ccfddl",
    "sources": [
     "ccfddl"
@@ -17110,7 +17147,15 @@
     "CORE": "A",
     "THCPL": "B"
    },
-   "deadlines": [],
+   "deadlines": [
+    {
+     "type": "paper",
+     "label": "Paper submission",
+     "utc": "2027-02-27T11:59:59Z",
+     "original": "2027-02-26 23:59:59 AoE",
+     "status": "verified"
+    }
+   ],
    "source": "ccfddl",
    "sources": [
     "ccfddl"
