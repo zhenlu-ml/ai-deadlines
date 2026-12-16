@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T01:28:22Z",
+ "generated": "2026-12-16T02:15:07Z",
  "categories": {
   "ML": "Machine Learning",
   "CV": "Computer Vision & Graphics",
@@ -698,8 +698,7 @@
      "type": "paper",
      "label": "AAAI fast track; eligible AAAI-27 Main Technical Track resubmissions only",
      "utc": "2026-12-12T11:59:59Z",
-     "original": "2026-12-11 23:59:59 AoE",
-     "status": "verified"
+     "original": "2026-12-11 23:59:59 AoE"
     }
    ],
    "source": "ccfddl",
