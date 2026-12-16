@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T02:15:07Z",
+ "generated": "2026-12-16T17:07:25Z",
  "categories": {
   "ML": "Machine Learning",
   "CV": "Computer Vision & Graphics",
@@ -4116,8 +4116,7 @@
      "type": "paper",
      "label": "Paper submission",
      "utc": "2026-12-13T11:59:59Z",
-     "original": "2026-12-12 23:59:59 AoE",
-     "status": "verified"
+     "original": "2026-12-12 23:59:59 AoE"
     }
    ],
    "source": "ccfddl",
