@@ -1,5 +1,5 @@
 window.DEADLINES = {
- "generated": "2026-12-17T12:54:56Z",
+ "generated": "2026-12-18T12:35:52Z",
  "categories": {
   "ML": "Machine Learning",
   "CV": "Computer Vision & Graphics",
@@ -3673,7 +3673,7 @@ window.DEADLINES = {
      "label": "Expected rebuttal March 29 - April 2; author notification on or before May 3.",
      "utc": "2027-01-30T11:59:59Z",
      "original": "2027-01-29 23:59:59 AoE",
-     "status": "verified"
+     "status": "unreachable"
     }
    ],
    "source": "ccfddl",
@@ -7510,8 +7510,7 @@ window.DEADLINES = {
      "type": "paper",
      "label": "Paper submission",
      "utc": "2026-12-15T11:59:59Z",
-     "original": "2026-12-14 23:59:59 AoE",
-     "status": "verified"
+     "original": "2026-12-14 23:59:59 AoE"
     }
    ],
    "source": "ccfddl",
