@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T11:56:26Z",
+ "generated": "2026-12-20T12:03:44Z",
  "categories": {
   "ML": "Machine Learning",
   "CV": "Computer Vision & Graphics",
@@ -10133,14 +10133,14 @@
      "label": "Abstract · All dates tentative; March 1 is paper registration; author rebuttal May 17 (provisional, cutoff unspecified)",
      "utc": "2027-03-02T11:59:59Z",
      "original": "2027-03-01 23:59:59 AoE",
-     "status": "verified"
+     "status": "unverified"
     },
     {
      "type": "paper",
      "label": "All dates tentative; March 1 is paper registration; author rebuttal May 17 (provisional, cutoff unspecified)",
      "utc": "2027-03-09T11:59:59Z",
      "original": "2027-03-08 23:59:59 AoE",
-     "status": "verified"
+     "status": "unverified"
     }
    ],
    "source": "ccfddl",
