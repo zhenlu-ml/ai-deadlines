@@ -1,5 +1,5 @@
 window.DEADLINES = {
- "generated": "2026-12-24T13:44:35Z",
+ "generated": "2026-12-25T13:37:49Z",
  "categories": {
   "ML": "Machine Learning",
   "CV": "Computer Vision & Graphics",
@@ -463,7 +463,7 @@ window.DEADLINES = {
    "place": "Virtual",
    "ranks": {
     "CCF": "B",
-    "CORE": "A*",
+    "CORE": "A",
     "THCPL": "B"
    },
    "deadlines": [
@@ -502,7 +502,7 @@ window.DEADLINES = {
    "place": "London, UK",
    "ranks": {
     "CCF": "B",
-    "CORE": "A*",
+    "CORE": "A",
     "THCPL": "B"
    },
    "deadlines": [
@@ -541,7 +541,7 @@ window.DEADLINES = {
    "place": "Auckland, New Zealand",
    "ranks": {
     "CCF": "B",
-    "CORE": "A*",
+    "CORE": "A",
     "THCPL": "B"
    },
    "deadlines": [
@@ -586,7 +586,7 @@ window.DEADLINES = {
    "place": "Detroit, Michigan, USA",
    "ranks": {
     "CCF": "B",
-    "CORE": "A*",
+    "CORE": "A",
     "THCPL": "B"
    },
    "deadlines": [
@@ -632,7 +632,7 @@ window.DEADLINES = {
    "place": "Paphos, Cyprus",
    "ranks": {
     "CCF": "B",
-    "CORE": "A*",
+    "CORE": "A",
     "THCPL": "B"
    },
    "deadlines": [
@@ -678,7 +678,7 @@ window.DEADLINES = {
    "place": "Hanoi, Vietnam",
    "ranks": {
     "CCF": "B",
-    "CORE": "A*",
+    "CORE": "A",
     "THCPL": "B"
    },
    "deadlines": [
@@ -2986,6 +2986,32 @@ window.DEADLINES = {
    ],
    "conflict": false,
    "note": "All deadlines are at 11:59pm AoE"
+  },
+  {
+   "id": "cikm2027",
+   "key": "cikm",
+   "title": "CIKM",
+   "year": 2027,
+   "full_name": "ACM International Conference on Information and Knowledge Management",
+   "subs": [
+    "DM",
+    "IRSM"
+   ],
+   "link": "https://cikm2027.org/",
+   "date": "November 1-5, 2027",
+   "place": "International Convention Centre Sydney, Sydney, Australia",
+   "ranks": {
+    "CCF": "B",
+    "CORE": "A",
+    "THCPL": "B"
+   },
+   "deadlines": [],
+   "source": "ccfddl",
+   "sources": [
+    "ccfddl"
+   ],
+   "conflict": false,
+   "note": null
   },
   {
    "id": "cogsci2022",
