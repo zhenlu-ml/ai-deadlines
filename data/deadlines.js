@@ -1,5 +1,5 @@
 window.DEADLINES = {
- "generated": "2026-12-25T13:37:49Z",
+ "generated": "2026-12-26T12:54:28Z",
  "categories": {
   "ML": "Machine Learning",
   "CV": "Computer Vision & Graphics",
@@ -2120,6 +2120,31 @@ window.DEADLINES = {
    "note": null
   },
   {
+   "id": "bmvc2027",
+   "key": "bmvc",
+   "title": "BMVC",
+   "year": 2027,
+   "full_name": "British Machine Vision Conference",
+   "subs": [
+    "CV"
+   ],
+   "link": "https://bmvc2027.bmva.org/",
+   "date": "September 13-16, 2027",
+   "place": "Bath, UK",
+   "ranks": {
+    "CCF": "C",
+    "CORE": "A",
+    "THCPL": "B"
+   },
+   "deadlines": [],
+   "source": "ccfddl",
+   "sources": [
+    "ccfddl"
+   ],
+   "conflict": false,
+   "note": null
+  },
+  {
    "id": "cec2022",
    "key": "cec",
    "title": "IEEE CEC",
@@ -3864,6 +3889,38 @@ window.DEADLINES = {
    "sources": [
     "ccfddl",
     "huggingface"
+   ],
+   "conflict": false,
+   "note": null
+  },
+  {
+   "id": "conll2027",
+   "key": "conll",
+   "title": "CoNLL",
+   "year": 2027,
+   "full_name": "Conference on Computational Natural Language Learning",
+   "subs": [
+    "NLP"
+   ],
+   "link": "https://conll.org/",
+   "date": "August 18-19, 2027",
+   "place": "Kyoto, Japan",
+   "ranks": {
+    "CCF": "C",
+    "CORE": "B"
+   },
+   "deadlines": [
+    {
+     "type": "paper",
+     "label": "Paper submission",
+     "utc": "2027-03-19T11:59:59Z",
+     "original": "2027-03-18 23:59:59 AoE",
+     "status": "verified"
+    }
+   ],
+   "source": "ccfddl",
+   "sources": [
+    "ccfddl"
    ],
    "conflict": false,
    "note": null
@@ -5859,6 +5916,39 @@ window.DEADLINES = {
    "sources": [
     "ccfddl",
     "huggingface"
+   ],
+   "conflict": false,
+   "note": null
+  },
+  {
+   "id": "emnlp2027",
+   "key": "emnlp",
+   "title": "EMNLP",
+   "year": 2027,
+   "full_name": "The annual Conference on Empirical Methods in Natural Language Processing",
+   "subs": [
+    "NLP"
+   ],
+   "link": "https://2027.emnlp.org/",
+   "date": "November 2-7, 2027",
+   "place": "Barceló Maya Riviera, Mexico",
+   "ranks": {
+    "CCF": "B",
+    "CORE": "A*",
+    "THCPL": "A"
+   },
+   "deadlines": [
+    {
+     "type": "paper",
+     "label": "ARR Submission",
+     "utc": "2027-04-06T11:59:59Z",
+     "original": "2027-04-05 23:59:59 AoE",
+     "status": "verified"
+    }
+   ],
+   "source": "ccfddl",
+   "sources": [
+    "ccfddl"
    ],
    "conflict": false,
    "note": null
@@ -10191,6 +10281,31 @@ window.DEADLINES = {
    "note": null
   },
   {
+   "id": "icpr2028",
+   "key": "icpr",
+   "title": "ICPR",
+   "year": 2028,
+   "full_name": "International Conference on Pattern Recognition",
+   "subs": [
+    "CV"
+   ],
+   "link": "https://icpr2028.org/",
+   "date": "August 20-24, 2028",
+   "place": "Sydney, Australia",
+   "ranks": {
+    "CCF": "C",
+    "CORE": "B",
+    "THCPL": "B"
+   },
+   "deadlines": [],
+   "source": "ccfddl",
+   "sources": [
+    "ccfddl"
+   ],
+   "conflict": false,
+   "note": null
+  },
+  {
    "id": "icra2022",
    "key": "icra",
    "title": "ICRA",
@@ -13008,6 +13123,20 @@ window.DEADLINES = {
      "label": "1st round of 2 total rounds",
      "utc": "2026-07-27T11:59:59Z",
      "original": "2026-07-26 23:59:59 AoE"
+    },
+    {
+     "type": "abstract",
+     "label": "Abstract · 2nd round of 2 total rounds",
+     "utc": "2027-01-19T11:59:59Z",
+     "original": "2027-01-18 23:59:59 AoE",
+     "status": "verified"
+    },
+    {
+     "type": "paper",
+     "label": "2nd round of 2 total rounds",
+     "utc": "2027-01-26T11:59:59Z",
+     "original": "2027-01-25 23:59:59 AoE",
+     "status": "verified"
     }
    ],
    "source": "ccfddl",
