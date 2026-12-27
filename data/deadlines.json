@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T12:54:28Z",
+ "generated": "2026-12-27T13:05:55Z",
  "categories": {
   "ML": "Machine Learning",
   "CV": "Computer Vision & Graphics",
@@ -3353,8 +3353,7 @@
      "type": "paper",
      "label": "Commitment deadline for long research papers reviewed by ARR",
      "utc": "2026-12-24T11:59:59Z",
-     "original": "2026-12-23 23:59:59 AoE",
-     "status": "verified"
+     "original": "2026-12-23 23:59:59 AoE"
     }
    ],
    "source": "ccfddl",
@@ -3869,7 +3868,7 @@
    "subs": [
     "NLP"
    ],
-   "link": "https://www.conll.org/",
+   "link": "https://www.conll.org/2026",
    "date": "July 3 - 4, 2026",
    "place": "San Diego, California, United States",
    "ranks": {
@@ -3902,7 +3901,7 @@
    "subs": [
     "NLP"
    ],
-   "link": "https://conll.org/",
+   "link": "https://www.conll.org/2027",
    "date": "August 18-19, 2027",
    "place": "Kyoto, Japan",
    "ranks": {
@@ -14253,8 +14252,7 @@
      "type": "paper",
      "label": "NAACL commitment after ARR meta-reviews; reviewed papers only",
      "utc": "2026-12-24T11:59:59Z",
-     "original": "2026-12-23 23:59:59 AoE",
-     "status": "verified"
+     "original": "2026-12-23 23:59:59 AoE"
     }
    ],
    "source": "ccfddl",
