@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T14:24:50Z",
+ "generated": "2027-01-01T14:53:07Z",
  "categories": {
   "ML": "Machine Learning",
   "CV": "Computer Vision & Graphics",
@@ -18,42 +18,6 @@
   "huggingface": "https://github.com/huggingface/ai-deadlines"
  },
  "conferences": [
-  {
-   "id": "3dv2022",
-   "key": "3dv",
-   "title": "3DV",
-   "year": 2022,
-   "full_name": "International Conference on 3D Vision",
-   "subs": [
-    "CV"
-   ],
-   "link": "https://3dvconf.github.io/2022/",
-   "date": "September 13-15, 2022",
-   "place": "Prague, Czechia and Online",
-   "ranks": {
-    "CCF": "C"
-   },
-   "deadlines": [
-    {
-     "type": "abstract",
-     "label": "Abstract · Registration / full paper",
-     "utc": "2022-06-03T06:59:59Z",
-     "original": "2022-06-02 23:59:59 UTC-7"
-    },
-    {
-     "type": "paper",
-     "label": "Registration / full paper",
-     "utc": "2022-06-03T06:59:59Z",
-     "original": "2022-06-02 23:59:59 UTC-7"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
   {
    "id": "3dv2024",
    "key": "3dv",
@@ -177,56 +141,6 @@
    "sources": [
     "ccfddl",
     "huggingface"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
-   "id": "aaai2022",
-   "key": "aaai",
-   "title": "AAAI",
-   "year": 2022,
-   "full_name": "AAAI Conference on Artificial Intelligence",
-   "subs": [
-    "ML"
-   ],
-   "link": "https://aaai.org/Conferences/AAAI-22/",
-   "date": "February 24-27, 2022",
-   "place": "Virtual",
-   "ranks": {
-    "CCF": "A",
-    "CORE": "A*",
-    "THCPL": "A"
-   },
-   "deadlines": [
-    {
-     "type": "abstract",
-     "label": "Abstract · Regular round",
-     "utc": "2021-08-31T11:59:59Z",
-     "original": "2021-08-30 23:59:59 AoE"
-    },
-    {
-     "type": "paper",
-     "label": "Regular round",
-     "utc": "2021-09-09T11:59:59Z",
-     "original": "2021-09-08 23:59:59 AoE"
-    },
-    {
-     "type": "abstract",
-     "label": "Abstract · NeurIPS fast track",
-     "utc": "2021-10-02T11:59:59Z",
-     "original": "2021-10-01 23:59:59 AoE"
-    },
-    {
-     "type": "paper",
-     "label": "NeurIPS fast track",
-     "utc": "2021-10-02T11:59:59Z",
-     "original": "2021-10-01 23:59:59 AoE"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
    ],
    "conflict": false,
    "note": null
@@ -447,45 +361,6 @@
    ],
    "conflict": false,
    "note": "All deadlines are \"anywhere on earth\" (AoE). Deadlines vary by track; the dates listed are for the Main Technical Track. More info <a href='https://aaai.org/conference/aaai/aaai-27/'>here</a>."
-  },
-  {
-   "id": "aamas2022",
-   "key": "aamas",
-   "title": "AAMAS",
-   "year": 2022,
-   "full_name": "International Conference on Autonomous Agents and Multiagent Systems",
-   "subs": [
-    "AP",
-    "MISC"
-   ],
-   "link": "https://aamas2022-conference.auckland.ac.nz/",
-   "date": "May 11-13, 2022",
-   "place": "Virtual",
-   "ranks": {
-    "CCF": "B",
-    "CORE": "A",
-    "THCPL": "B"
-   },
-   "deadlines": [
-    {
-     "type": "abstract",
-     "label": "Abstract",
-     "utc": "2021-10-02T11:59:59Z",
-     "original": "2021-10-01 23:59:59 AoE"
-    },
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2021-10-09T11:59:59Z",
-     "original": "2021-10-08 23:59:59 AoE"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
   },
   {
    "id": "aamas2023",
@@ -710,37 +585,6 @@
    "note": "Dates listed are for the Main Track. More info <a href='https://warwick.ac.uk/fac/sci/dcs/aamas2027/'>here</a>."
   },
   {
-   "id": "accv2022",
-   "key": "accv",
-   "title": "ACCV",
-   "year": 2022,
-   "full_name": "Asian Conference on Computer Vision",
-   "subs": [
-    "CV"
-   ],
-   "link": "https://web.archive.org/web/20221219093710/https://accv2022.org/en/",
-   "date": "December 6-8, 2022",
-   "place": "Macau, China and Online",
-   "ranks": {
-    "CCF": "C",
-    "CORE": "B"
-   },
-   "deadlines": [
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2022-07-07T06:59:59Z",
-     "original": "2022-07-06 23:59:59 UTC-7"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
    "id": "accv2024",
    "key": "accv",
    "title": "ACCV",
@@ -805,80 +649,6 @@
      "label": "Paper submission",
      "utc": "2026-07-05T23:59:59Z",
      "original": "2026-07-05 23:59:59 UTC+0"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
-   "id": "acl2022",
-   "key": "acl",
-   "title": "ACL",
-   "year": 2022,
-   "full_name": "Annual Meeting of the Association for Computational Linguistics",
-   "subs": [
-    "NLP"
-   ],
-   "link": "https://2022.aclweb.org/",
-   "date": "May 23-25, 2022",
-   "place": "Dublin, Ireland (Hybrid)",
-   "ranks": {
-    "CCF": "A",
-    "CORE": "A*",
-    "THCPL": "A"
-   },
-   "deadlines": [
-    {
-     "type": "paper",
-     "label": "ARR May cycle",
-     "utc": "2021-05-16T11:59:59Z",
-     "original": "2021-05-15 23:59:59 AoE"
-    },
-    {
-     "type": "paper",
-     "label": "ARR June cycle",
-     "utc": "2021-06-16T11:59:59Z",
-     "original": "2021-06-15 23:59:59 AoE"
-    },
-    {
-     "type": "paper",
-     "label": "ARR July cycle",
-     "utc": "2021-07-16T11:59:59Z",
-     "original": "2021-07-15 23:59:59 AoE"
-    },
-    {
-     "type": "paper",
-     "label": "ARR August cycle",
-     "utc": "2021-08-16T11:59:59Z",
-     "original": "2021-08-15 23:59:59 AoE"
-    },
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2021-09-16T11:59:59Z",
-     "original": "2021-09-15 23:59:59 AoE"
-    },
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2021-10-16T11:59:59Z",
-     "original": "2021-10-15 23:59:59 AoE"
-    },
-    {
-     "type": "paper",
-     "label": "Final ARR submission",
-     "utc": "2021-11-16T11:59:59Z",
-     "original": "2021-11-15 23:59:59 AoE"
-    },
-    {
-     "type": "paper",
-     "label": "ARR commitment; reviewed papers only",
-     "utc": "2022-01-16T11:59:59Z",
-     "original": "2022-01-15 23:59:59 AoE"
     }
    ],
    "source": "ccfddl",
@@ -1094,49 +864,6 @@
    "note": null
   },
   {
-   "id": "acml2022",
-   "key": "acml",
-   "title": "ACML",
-   "year": 2022,
-   "full_name": "Asian Conference on Machine Learning",
-   "subs": [
-    "ML"
-   ],
-   "link": "https://www.acml-conf.org/2022/",
-   "date": "December 12-14, 2022",
-   "place": "Hyderabad, India (Hybrid)",
-   "ranks": {
-    "CCF": "C",
-    "CORE": "C"
-   },
-   "deadlines": [
-    {
-     "type": "abstract",
-     "label": "Abstract · Journal Track",
-     "utc": "2022-05-27T11:59:59Z",
-     "original": "2022-05-26 23:59:59 AoE"
-    },
-    {
-     "type": "paper",
-     "label": "Journal Track",
-     "utc": "2022-05-27T11:59:59Z",
-     "original": "2022-05-26 23:59:59 AoE"
-    },
-    {
-     "type": "paper",
-     "label": "Conference Track",
-     "utc": "2022-06-24T11:59:59Z",
-     "original": "2022-06-23 23:59:59 AoE"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
    "id": "acml2023",
    "key": "acml",
    "title": "ACML",
@@ -1287,45 +1014,6 @@
      "label": "Conference Track",
      "utc": "2026-07-06T11:59:59Z",
      "original": "2026-07-05 23:59:59 AoE"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
-   "id": "acmmm2022",
-   "key": "acmmm",
-   "title": "ACM MM",
-   "year": 2022,
-   "full_name": "ACM International Conference on Multimedia",
-   "subs": [
-    "CV",
-    "MISC"
-   ],
-   "link": "https://2022.acmmm.org/",
-   "date": "October 11-13, 2022",
-   "place": "Lisbon, Portugal",
-   "ranks": {
-    "CCF": "A",
-    "CORE": "A*",
-    "THCPL": "A"
-   },
-   "deadlines": [
-    {
-     "type": "abstract",
-     "label": "Abstract",
-     "utc": "2022-04-01T11:59:59Z",
-     "original": "2022-03-31 23:59:59 AoE"
-    },
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2022-04-12T11:59:59Z",
-     "original": "2022-04-11 23:59:59 AoE"
     }
    ],
    "source": "ccfddl",
@@ -1512,44 +1200,6 @@
     "THCPL": "A"
    },
    "deadlines": [],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
-   "id": "aistats2022",
-   "key": "aistats",
-   "title": "AISTATS",
-   "year": 2022,
-   "full_name": "International Conference on Artificial Intelligence and Statistics",
-   "subs": [
-    "ML"
-   ],
-   "link": "https://aistats.org/aistats2022/",
-   "date": "March 28-30, 2022",
-   "place": "Virtual",
-   "ranks": {
-    "CCF": "C",
-    "CORE": "A",
-    "THCPL": "B"
-   },
-   "deadlines": [
-    {
-     "type": "abstract",
-     "label": "Abstract",
-     "utc": "2021-10-09T11:59:00Z",
-     "original": "2021-10-09 11:59:00 UTC+0"
-    },
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2021-10-15T11:59:00Z",
-     "original": "2021-10-15 11:59:00 UTC+0"
-    }
-   ],
    "source": "ccfddl",
    "sources": [
     "ccfddl"
@@ -1750,31 +1400,6 @@
    "note": null
   },
   {
-   "id": "alt2022",
-   "key": "alt",
-   "title": "ALT",
-   "year": 2022,
-   "full_name": "International Conference on Algorithmic Learning Theory",
-   "subs": [
-    "ML"
-   ],
-   "link": "https://algorithmiclearningtheory.org/alt2022/",
-   "date": "March 29 - April 1, 2022",
-   "place": "Paris, France (Hybrid)",
-   "ranks": {
-    "CCF": "C",
-    "CORE": "B",
-    "THCPL": "B"
-   },
-   "deadlines": [],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
    "id": "alt2023",
    "key": "alt",
    "title": "ALT",
@@ -1920,44 +1545,6 @@
      "label": "Paper submission",
      "utc": "2026-10-13T11:59:59Z",
      "original": "2026-10-12 23:59:59 AoE"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
-   "id": "bmvc2022",
-   "key": "bmvc",
-   "title": "BMVC",
-   "year": 2022,
-   "full_name": "British Machine Vision Conference",
-   "subs": [
-    "CV"
-   ],
-   "link": "https://bmvc2022.org/",
-   "date": "November 21-24, 2022",
-   "place": "London, UK (Hybrid)",
-   "ranks": {
-    "CCF": "C",
-    "CORE": "A",
-    "THCPL": "B"
-   },
-   "deadlines": [
-    {
-     "type": "abstract",
-     "label": "Abstract",
-     "utc": "2022-07-25T23:59:59Z",
-     "original": "2022-07-25 23:59:59 UTC+0"
-    },
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2022-07-29T23:59:59Z",
-     "original": "2022-07-29 23:59:59 UTC+0"
     }
    ],
    "source": "ccfddl",
@@ -2145,43 +1732,6 @@
    "note": null
   },
   {
-   "id": "cec2022",
-   "key": "cec",
-   "title": "IEEE CEC",
-   "year": 2022,
-   "full_name": "IEEE Congress on Evolutionary Computation",
-   "subs": [
-    "MISC"
-   ],
-   "link": "https://wcci2022.org/",
-   "date": "July 19-23, 2022",
-   "place": "Padua, Italy",
-   "ranks": {
-    "CCF": "C",
-    "CORE": "B"
-   },
-   "deadlines": [
-    {
-     "type": "abstract",
-     "label": "Abstract",
-     "utc": "2022-02-01T11:59:59Z",
-     "original": "2022-01-31 23:59:59 AoE"
-    },
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2022-02-15T11:59:59Z",
-     "original": "2022-02-14 23:59:59 AoE"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
    "id": "cec2023",
    "key": "cec",
    "title": "IEEE CEC",
@@ -2338,44 +1888,6 @@
     "huggingface"
    ],
    "conflict": true,
-   "note": null
-  },
-  {
-   "id": "chi2022",
-   "key": "chi",
-   "title": "CHI",
-   "year": 2022,
-   "full_name": "ACM Conference on Human Factors in Computing Systems",
-   "subs": [
-    "HCI"
-   ],
-   "link": "https://chi2022.acm.org/",
-   "date": "May 2-5, 2022",
-   "place": "New Orleans, Louisiana, USA",
-   "ranks": {
-    "CCF": "A",
-    "CORE": "A*",
-    "THCPL": "A"
-   },
-   "deadlines": [
-    {
-     "type": "abstract",
-     "label": "Abstract",
-     "utc": "2021-09-03T11:59:59Z",
-     "original": "2021-09-02 23:59:59 AoE"
-    },
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2021-09-10T11:59:59Z",
-     "original": "2021-09-09 23:59:59 AoE"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
    "note": null
   },
   {
@@ -2564,43 +2076,6 @@
    ],
    "conflict": false,
    "note": "No abstract deadline for CHI 2027. Paper submission due Sep 10, 2026. More info <a href='https://chi2027.acm.org/authors/papers/'>here</a>."
-  },
-  {
-   "id": "chiir2022",
-   "key": "chiir",
-   "title": "CHIIR",
-   "year": 2022,
-   "full_name": "ACM SIGIR Conference on Human Information Interaction and Retrieval",
-   "subs": [
-    "IRSM",
-    "HCI"
-   ],
-   "link": "https://ai.ur.de/chiir2022/",
-   "date": "March 14-18, 2022",
-   "place": "Virtual (originally Regensburg, Germany)",
-   "ranks": {
-    "CORE": "B"
-   },
-   "deadlines": [
-    {
-     "type": "abstract",
-     "label": "Abstract",
-     "utc": "2021-10-06T11:59:59Z",
-     "original": "2021-10-05 23:59:59 AoE"
-    },
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2021-10-13T11:59:59Z",
-     "original": "2021-10-12 23:59:59 AoE"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
   },
   {
    "id": "chiir2023",
@@ -2816,45 +2291,6 @@
    "note": null
   },
   {
-   "id": "cikm2022",
-   "key": "cikm",
-   "title": "CIKM",
-   "year": 2022,
-   "full_name": "ACM International Conference on Information and Knowledge Management",
-   "subs": [
-    "DM",
-    "IRSM"
-   ],
-   "link": "https://www.cikm2022.org/",
-   "date": "October 17-22, 2022",
-   "place": "Atlanta, Georgia, USA",
-   "ranks": {
-    "CCF": "B",
-    "CORE": "A",
-    "THCPL": "B"
-   },
-   "deadlines": [
-    {
-     "type": "abstract",
-     "label": "Abstract",
-     "utc": "2022-05-13T11:59:59Z",
-     "original": "2022-05-12 23:59:59 AoE"
-    },
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2022-05-20T11:59:59Z",
-     "original": "2022-05-19 23:59:59 AoE"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
    "id": "cikm2023",
    "key": "cikm",
    "title": "CIKM",
@@ -3039,30 +2475,6 @@
    "note": null
   },
   {
-   "id": "cogsci2022",
-   "key": "cogsci",
-   "title": "CogSci",
-   "year": 2022,
-   "full_name": "Annual Meeting of the Cognitive Science Society",
-   "subs": [
-    "MISC"
-   ],
-   "link": "https://cognitivesciencesociety.org/cogsci-2022/",
-   "date": "July 28-30, 2022",
-   "place": "Toronto, Canada (Hybrid)",
-   "ranks": {
-    "CCF": "B",
-    "CORE": "B"
-   },
-   "deadlines": [],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
    "id": "cogsci2023",
    "key": "cogsci",
    "title": "CogSci",
@@ -3203,38 +2615,6 @@
     "CORE": "B"
    },
    "deadlines": [],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
-   "id": "coling2022",
-   "key": "coling",
-   "title": "COLING",
-   "year": 2022,
-   "full_name": "International Conference on Computational Linguistics",
-   "subs": [
-    "NLP"
-   ],
-   "link": "https://coling2022.org/",
-   "date": "October 12-15, 2022",
-   "place": "Gyeongju, Republic of Korea (Hybrid)",
-   "ranks": {
-    "CCF": "B",
-    "CORE": "B",
-    "THCPL": "B"
-   },
-   "deadlines": [
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2022-05-18T11:59:59Z",
-     "original": "2022-05-17 23:59:59 AoE"
-    }
-   ],
    "source": "ccfddl",
    "sources": [
     "ccfddl"
@@ -3539,38 +2919,6 @@
    "note": null
   },
   {
-   "id": "colt2022",
-   "key": "colt",
-   "title": "COLT",
-   "year": 2022,
-   "full_name": "Annual Conference on Learning Theory",
-   "subs": [
-    "ML"
-   ],
-   "link": "https://learningtheory.org/colt2022/index.html",
-   "date": "July 2-5, 2022",
-   "place": "London, UK (Hybrid)",
-   "ranks": {
-    "CCF": "B",
-    "CORE": "A*",
-    "THCPL": "A"
-   },
-   "deadlines": [
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2022-02-10T00:00:00Z",
-     "original": "2022-02-09 16:00:00 UTC-8"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
    "id": "colt2023",
    "key": "colt",
    "title": "COLT",
@@ -3734,37 +3082,6 @@
    "note": null
   },
   {
-   "id": "conll2022",
-   "key": "conll",
-   "title": "CoNLL",
-   "year": 2022,
-   "full_name": "Conference on Computational Natural Language Learning",
-   "subs": [
-    "NLP"
-   ],
-   "link": "https://www.conll.org/2022",
-   "date": "December 7-8, 2022",
-   "place": "Abu Dhabi, United Arab Emirates (Hybrid)",
-   "ranks": {
-    "CCF": "C",
-    "CORE": "B"
-   },
-   "deadlines": [
-    {
-     "type": "paper",
-     "label": "Direct submissions; ARR commitment deadline: August 1, 2022, 23:59 UTC-12",
-     "utc": "2022-07-01T11:59:59Z",
-     "original": "2022-06-30 23:59:59 AoE"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
    "id": "conll2023",
    "key": "conll",
    "title": "CoNLL",
@@ -3917,28 +3234,6 @@
      "status": "verified"
     }
    ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
-   "id": "corl2022",
-   "key": "corl",
-   "title": "CoRL",
-   "year": 2022,
-   "full_name": "The Conference on Robot Learning",
-   "subs": [
-    "RO",
-    "ML"
-   ],
-   "link": "https://web.archive.org/web/20221215143549/https://corl2022.org/",
-   "date": "December 15-18, 2022",
-   "place": "Auckland, New Zealand (Hybrid)",
-   "ranks": {},
-   "deadlines": [],
    "source": "ccfddl",
    "sources": [
     "ccfddl"
@@ -4209,44 +3504,6 @@
    "note": null
   },
   {
-   "id": "cscw2022",
-   "key": "cscw",
-   "title": "CSCW",
-   "year": 2022,
-   "full_name": "ACM Conference on Computer Supported Cooperative Work and Social Computing",
-   "subs": [
-    "HCI"
-   ],
-   "link": "https://cscw.acm.org/2022/",
-   "date": "November 8-22, 2022",
-   "place": "Virtual",
-   "ranks": {
-    "CCF": "A",
-    "CORE": "A",
-    "THCPL": "A"
-   },
-   "deadlines": [
-    {
-     "type": "paper",
-     "label": "July 2021 cycle",
-     "utc": "2021-07-16T11:59:59Z",
-     "original": "2021-07-15 23:59:59 AoE"
-    },
-    {
-     "type": "paper",
-     "label": "January 2022 cycle",
-     "utc": "2022-01-16T11:59:59Z",
-     "original": "2022-01-15 23:59:59 AoE"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
    "id": "cscw2023",
    "key": "cscw",
    "title": "CSCW",
@@ -4410,44 +3667,6 @@
     "THCPL": "A"
    },
    "deadlines": [],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
-   "id": "cvpr2022",
-   "key": "cvpr",
-   "title": "CVPR",
-   "year": 2022,
-   "full_name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
-   "subs": [
-    "CV"
-   ],
-   "link": "http://cvpr2022.thecvf.com/",
-   "date": "June 21-24 and 28 (virtual posters), 2022",
-   "place": "New Orleans, Louisiana (Hybrid)",
-   "ranks": {
-    "CCF": "A",
-    "CORE": "A*",
-    "THCPL": "A"
-   },
-   "deadlines": [
-    {
-     "type": "abstract",
-     "label": "Abstract",
-     "utc": "2021-11-10T07:59:59Z",
-     "original": "2021-11-09 23:59:59 UTC-8"
-    },
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2021-11-18T19:59:00Z",
-     "original": "2021-11-18 11:59:00 UTC-8"
-    }
-   ],
    "source": "ccfddl",
    "sources": [
     "ccfddl"
@@ -4799,43 +4018,6 @@
    "note": null
   },
   {
-   "id": "ecai2022",
-   "key": "ecai",
-   "title": "ECAI",
-   "year": 2022,
-   "full_name": "European Conference on Artificial Intelligence",
-   "subs": [
-    "ML"
-   ],
-   "link": "https://ijcai-22.org/",
-   "date": "July 25-29, 2022",
-   "place": "Vienna, Austria",
-   "ranks": {
-    "CCF": "B",
-    "CORE": "A"
-   },
-   "deadlines": [
-    {
-     "type": "abstract",
-     "label": "Abstract · Joint IJCAI-ECAI",
-     "utc": "2022-01-08T11:59:00Z",
-     "original": "2022-01-08 12:59:00 UTC+1"
-    },
-    {
-     "type": "paper",
-     "label": "Joint IJCAI-ECAI",
-     "utc": "2022-01-14T22:59:59Z",
-     "original": "2022-01-14 23:59:59 UTC+1"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
    "id": "ecai2023",
    "key": "ecai",
    "title": "ECAI",
@@ -5025,38 +4207,6 @@
    "note": null
   },
   {
-   "id": "eccv2022",
-   "key": "eccv",
-   "title": "ECCV",
-   "year": 2022,
-   "full_name": "European Conference on Computer Vision",
-   "subs": [
-    "CV"
-   ],
-   "link": "https://eccv2022.ecva.net/",
-   "date": "October 25-27, 2022",
-   "place": "Tel-Aviv, Israel (Hybrid)",
-   "ranks": {
-    "CCF": "B",
-    "CORE": "A*",
-    "THCPL": "A"
-   },
-   "deadlines": [
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2022-03-07T19:59:00Z",
-     "original": "2022-03-07 11:59:00 UTC-8"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
    "id": "eccv2024",
    "key": "eccv",
    "title": "ECCV",
@@ -5141,44 +4291,6 @@
    "sources": [
     "ccfddl",
     "huggingface"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
-   "id": "ecir2022",
-   "key": "ecir",
-   "title": "ECIR",
-   "year": 2022,
-   "full_name": "European Conference on Information Retrieval",
-   "subs": [
-    "IRSM"
-   ],
-   "link": "https://ecir2022.org/",
-   "date": "April 11-13, 2022",
-   "place": "Stavanger, Norway (with remote attendance)",
-   "ranks": {
-    "CCF": "C",
-    "CORE": "A",
-    "THCPL": "B"
-   },
-   "deadlines": [
-    {
-     "type": "abstract",
-     "label": "Abstract",
-     "utc": "2021-10-01T11:59:59Z",
-     "original": "2021-09-30 23:59:59 AoE"
-    },
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2021-10-08T11:59:59Z",
-     "original": "2021-10-07 23:59:59 AoE"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
    ],
    "conflict": false,
    "note": null
@@ -5417,44 +4529,6 @@
    ],
    "conflict": false,
    "note": "More info <a href='https://www.ecir2027.co.uk/'>here</a>. Deadlines are \"current proposed\" per the official website and may be subject to change."
-  },
-  {
-   "id": "ecmlpkdd2022",
-   "key": "ecmlpkdd",
-   "title": "ECML-PKDD",
-   "year": 2022,
-   "full_name": "European Conference on Machine Learning and 25th Principles and Practice of Knowledge Discovery in Databases",
-   "subs": [
-    "ML",
-    "DM"
-   ],
-   "link": "https://2022.ecmlpkdd.org/index.php/key-dates-deadlines/",
-   "date": "September 20-22, 2022",
-   "place": "Grenoble, France",
-   "ranks": {
-    "CCF": "B",
-    "CORE": "A"
-   },
-   "deadlines": [
-    {
-     "type": "abstract",
-     "label": "Abstract · Research track",
-     "utc": "2022-03-31T11:59:59Z",
-     "original": "2022-03-30 23:59:59 AoE"
-    },
-    {
-     "type": "paper",
-     "label": "Research track",
-     "utc": "2022-04-07T11:59:59Z",
-     "original": "2022-04-06 23:59:59 AoE"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
   },
   {
    "id": "ecmlpkdd2023",
@@ -5711,50 +4785,6 @@
    "note": null
   },
   {
-   "id": "emnlp2022",
-   "key": "emnlp",
-   "title": "EMNLP",
-   "year": 2022,
-   "full_name": "The annual Conference on Empirical Methods in Natural Language Processing",
-   "subs": [
-    "NLP"
-   ],
-   "link": "https://2022.emnlp.org",
-   "date": "December 9-11, 2022",
-   "place": "Abu Dhabi (Hybrid)",
-   "ranks": {
-    "CCF": "B",
-    "CORE": "A*",
-    "THCPL": "A"
-   },
-   "deadlines": [
-    {
-     "type": "abstract",
-     "label": "Abstract · Direct submission",
-     "utc": "2022-06-18T11:59:59Z",
-     "original": "2022-06-17 23:59:59 AoE"
-    },
-    {
-     "type": "paper",
-     "label": "Direct submission",
-     "utc": "2022-06-25T11:59:59Z",
-     "original": "2022-06-24 23:59:59 AoE"
-    },
-    {
-     "type": "paper",
-     "label": "Commitment deadline for papers reviewed by ARR",
-     "utc": "2022-07-25T11:59:59Z",
-     "original": "2022-07-24 23:59:59 AoE"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
    "id": "emnlp2023",
    "key": "emnlp",
    "title": "EMNLP",
@@ -5943,36 +4973,6 @@
      "utc": "2027-04-06T11:59:59Z",
      "original": "2027-04-05 23:59:59 AoE",
      "status": "verified"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
-   "id": "esann2022",
-   "key": "esann",
-   "title": "ESANN",
-   "year": 2022,
-   "full_name": "European Symposium on Artificial Neural Networks, Computational Intelligence and Machine Learning",
-   "subs": [
-    "ML"
-   ],
-   "link": "https://www.esann.org/",
-   "date": "October 5-7, 2022",
-   "place": "Bruges, Belgium and Online",
-   "ranks": {
-    "CORE": "B"
-   },
-   "deadlines": [
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2022-05-10T11:59:59Z",
-     "original": "2022-05-09 23:59:59 AoE"
     }
    ],
    "source": "ccfddl",
@@ -6211,44 +5211,6 @@
    "note": null
   },
   {
-   "id": "eurographics2022",
-   "key": "eurographics",
-   "title": "Eurographics",
-   "year": 2022,
-   "full_name": "Eurographics",
-   "subs": [
-    "CV"
-   ],
-   "link": "https://eg2022.univ-reims.fr/",
-   "date": "April 25-29, 2022",
-   "place": "Reims, France and Online",
-   "ranks": {
-    "CCF": "B",
-    "CORE": "B",
-    "THCPL": "B"
-   },
-   "deadlines": [
-    {
-     "type": "abstract",
-     "label": "Abstract",
-     "utc": "2021-09-26T23:59:59Z",
-     "original": "2021-09-26 23:59:59 UTC+0"
-    },
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2021-10-03T23:59:59Z",
-     "original": "2021-10-03 23:59:59 UTC+0"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
    "id": "eurographics2023",
    "key": "eurographics",
    "title": "Eurographics",
@@ -6431,34 +5393,6 @@
    "sources": [
     "ccfddl",
     "huggingface"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
-   "id": "eusipco2022",
-   "key": "eusipco",
-   "title": "EUSIPCO",
-   "year": 2022,
-   "full_name": "European Signal Processing Conference",
-   "subs": [
-    "SP"
-   ],
-   "link": "https://2022.eusipco.org/",
-   "date": "August 29 - September 2, 2022",
-   "place": "Belgrade, Serbia (Hybrid)",
-   "ranks": {},
-   "deadlines": [
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2022-03-08T09:59:59Z",
-     "original": "2022-03-07 23:59:59 UTC-10"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
    ],
    "conflict": false,
    "note": null
@@ -6842,44 +5776,6 @@
    "note": null
   },
   {
-   "id": "gecco2022",
-   "key": "gecco",
-   "title": "GECCO",
-   "year": 2022,
-   "full_name": "Genetic and Evolutionary Computation Conference",
-   "subs": [
-    "MISC"
-   ],
-   "link": "https://gecco-2022.sigevo.org/",
-   "date": "July 11-13, 2022",
-   "place": "Boston, USA (Hybrid)",
-   "ranks": {
-    "CCF": "C",
-    "CORE": "A",
-    "THCPL": "B"
-   },
-   "deadlines": [
-    {
-     "type": "abstract",
-     "label": "Abstract",
-     "utc": "2022-01-28T11:59:59Z",
-     "original": "2022-01-27 23:59:59 AoE"
-    },
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2022-02-04T11:59:59Z",
-     "original": "2022-02-03 23:59:59 AoE"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
    "id": "gecco2023",
    "key": "gecco",
    "title": "GECCO",
@@ -7072,34 +5968,6 @@
    "note": null
   },
   {
-   "id": "icaif2022",
-   "key": "icaif",
-   "title": "ICAIF",
-   "year": 2022,
-   "full_name": "International Conference on AI in Finance",
-   "subs": [
-    "MISC"
-   ],
-   "link": "https://ai-finance.org/icaif22/",
-   "date": "November 3-4, 2022",
-   "place": "New York, NY, USA (Hybrid)",
-   "ranks": {},
-   "deadlines": [
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2022-07-07T11:59:59Z",
-     "original": "2022-07-06 23:59:59 AoE"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
    "id": "icaif2023",
    "key": "icaif",
    "title": "ICAIF",
@@ -7202,37 +6070,6 @@
      "label": "Paper submission",
      "utc": "2026-08-10T11:59:59Z",
      "original": "2026-08-09 23:59:59 AoE"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
-   "id": "icann2022",
-   "key": "icann",
-   "title": "ICANN",
-   "year": 2022,
-   "full_name": "International Conference on Artificial Neural Networks",
-   "subs": [
-    "ML"
-   ],
-   "link": "https://e-nns.org/icann2022/",
-   "date": "September 6-9, 2022",
-   "place": "Bristol, UK (Hybrid)",
-   "ranks": {
-    "CCF": "C",
-    "CORE": "C"
-   },
-   "deadlines": [
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2022-04-14T11:59:59Z",
-     "original": "2022-04-13 23:59:59 AoE"
     }
    ],
    "source": "ccfddl",
@@ -7397,44 +6234,6 @@
      "utc": "2027-03-17T11:59:59Z",
      "original": "2027-03-16 23:59:59 AoE",
      "status": "verified"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
-   "id": "icaps2022",
-   "key": "icaps",
-   "title": "ICAPS",
-   "year": 2022,
-   "full_name": "International Conference on Automated Planning and Scheduling",
-   "subs": [
-    "AP"
-   ],
-   "link": "https://icaps22.icaps-conference.org/",
-   "date": "June 13-24, 2022",
-   "place": "Virtual",
-   "ranks": {
-    "CCF": "B",
-    "CORE": "A*",
-    "THCPL": "B"
-   },
-   "deadlines": [
-    {
-     "type": "abstract",
-     "label": "Abstract",
-     "utc": "2021-12-11T11:59:59Z",
-     "original": "2021-12-10 23:59:59 AoE"
-    },
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2021-12-16T11:59:59Z",
-     "original": "2021-12-15 23:59:59 AoE"
     }
    ],
    "source": "ccfddl",
@@ -7635,38 +6434,6 @@
    "note": null
   },
   {
-   "id": "icassp2022",
-   "key": "icassp",
-   "title": "ICASSP",
-   "year": 2022,
-   "full_name": "IEEE International Conference on Acoustics, Speech, and Signal Processing",
-   "subs": [
-    "SP"
-   ],
-   "link": "https://2022.ieeeicassp.org",
-   "date": "May 7-13 (Virtual) and May 24-27 (In-person), 2022",
-   "place": "Singapore and Online",
-   "ranks": {
-    "CCF": "B",
-    "CORE": "B",
-    "THCPL": "B"
-   },
-   "deadlines": [
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2021-10-06T23:59:59Z",
-     "original": "2021-10-06 23:59:59 UTC+0"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
    "id": "icassp2023",
    "key": "icassp",
    "title": "ICASSP",
@@ -7846,37 +6613,6 @@
     "THCPL": "B"
    },
    "deadlines": [],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
-   "id": "iccbr2022",
-   "key": "iccbr",
-   "title": "ICCBR",
-   "year": 2022,
-   "full_name": "International Conference on Case-Based Reasoning",
-   "subs": [
-    "KR"
-   ],
-   "link": "https://iccbr2022.loria.fr/",
-   "date": "September 13-15, 2022",
-   "place": "Nancy, France",
-   "ranks": {
-    "CCF": "B",
-    "CORE": "C"
-   },
-   "deadlines": [
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2022-05-02T11:59:59Z",
-     "original": "2022-05-01 23:59:59 AoE"
-    }
-   ],
    "source": "ccfddl",
    "sources": [
     "ccfddl"
@@ -8363,38 +7099,6 @@
    "note": null
   },
   {
-   "id": "icdm2022",
-   "key": "icdm",
-   "title": "ICDM",
-   "year": 2022,
-   "full_name": "IEEE International Conference on Data Mining",
-   "subs": [
-    "DM"
-   ],
-   "link": "https://icdm22.cse.usf.edu/key-dates.html",
-   "date": "November 28 - December 1, 2022",
-   "place": "Orlando, FL, USA",
-   "ranks": {
-    "CCF": "B",
-    "CORE": "A*",
-    "THCPL": "B"
-   },
-   "deadlines": [
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2022-06-11T06:59:59Z",
-     "original": "2022-06-10 23:59:59 UTC-7"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
    "id": "icdm2023",
    "key": "icdm",
    "title": "ICDM",
@@ -8564,39 +7268,6 @@
    "note": null
   },
   {
-   "id": "icip2022",
-   "key": "icip",
-   "title": "ICIP",
-   "year": 2022,
-   "full_name": "The IEEE International Conference on Image Processing",
-   "subs": [
-    "CV",
-    "SP"
-   ],
-   "link": "https://2022.ieeeicip.org/",
-   "date": "October 3-7 (Virtual) and October 17-19 (In-person), 2022",
-   "place": "Bordeaux, France",
-   "ranks": {
-    "CCF": "C",
-    "CORE": "B",
-    "THCPL": "B"
-   },
-   "deadlines": [
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2022-02-26T11:59:59Z",
-     "original": "2022-02-25 23:59:59 AoE"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
    "id": "icip2023",
    "key": "icip",
    "title": "ICIP",
@@ -8753,44 +7424,6 @@
      "utc": "2027-04-01T11:59:59Z",
      "original": "2027-03-31 23:59:59 AoE",
      "status": "verified"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
-   "id": "iclr2022",
-   "key": "iclr",
-   "title": "ICLR",
-   "year": 2022,
-   "full_name": "International Conference on Learning Representations",
-   "subs": [
-    "ML"
-   ],
-   "link": "https://iclr.cc/Conferences/2022",
-   "date": "April 25-29, 2022",
-   "place": "Virtual conference",
-   "ranks": {
-    "CCF": "A",
-    "CORE": "A*",
-    "THCPL": "A"
-   },
-   "deadlines": [
-    {
-     "type": "abstract",
-     "label": "Abstract",
-     "utc": "2021-09-29T00:00:00Z",
-     "original": "2021-09-28 17:00:00 UTC-7"
-    },
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2021-10-06T00:00:00Z",
-     "original": "2021-10-05 17:00:00 UTC-7"
     }
    ],
    "source": "ccfddl",
@@ -8994,38 +7627,6 @@
    "note": "Mandatory abstract deadline on Sep 18, 2026. More info <a href='https://iclr.cc/Conferences/2027/Dates'>here</a>."
   },
   {
-   "id": "icme2022",
-   "key": "icme",
-   "title": "ICME",
-   "year": 2022,
-   "full_name": "The IEEE International Conference on Multimedia & Expo",
-   "subs": [
-    "CV",
-    "SP"
-   ],
-   "link": "http://2022.ieeeicme.org/paper.html",
-   "date": "July 19-21, 2022",
-   "place": "Taipei, Taiwan, China",
-   "ranks": {
-    "CCF": "B",
-    "CORE": "A"
-   },
-   "deadlines": [
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2021-12-23T07:59:59Z",
-     "original": "2021-12-22 23:59:59 UTC-8"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
    "id": "icme2023",
    "key": "icme",
    "title": "ICME",
@@ -9187,38 +7788,6 @@
    "note": null
   },
   {
-   "id": "icmi2022",
-   "key": "icmi",
-   "title": "ICMI",
-   "year": 2022,
-   "full_name": "ACM International Conference on Multimodal Interaction",
-   "subs": [
-    "HCI"
-   ],
-   "link": "https://icmi.acm.org/2022/",
-   "date": "November 8-10, 2022",
-   "place": "Bengaluru, India",
-   "ranks": {
-    "CCF": "C",
-    "CORE": "B",
-    "THCPL": "B"
-   },
-   "deadlines": [
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2022-05-28T06:59:59Z",
-     "original": "2022-05-27 23:59:59 UTC-7"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
    "id": "icmi2023",
    "key": "icmi",
    "title": "ICMI",
@@ -9361,44 +7930,6 @@
      "label": "Paper deadline extended to Apr 23, 23:59 AoE; normalized to UTC-7",
      "utc": "2026-04-24T11:59:59Z",
      "original": "2026-04-24 04:59:59 UTC-7"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
-   "id": "icml2022",
-   "key": "icml",
-   "title": "ICML",
-   "year": 2022,
-   "full_name": "International Conference on Machine Learning",
-   "subs": [
-    "ML"
-   ],
-   "link": "https://icml.cc/Conferences/2022",
-   "date": "July 17-23, 2022",
-   "place": "Baltimore, Maryland USA",
-   "ranks": {
-    "CCF": "A",
-    "CORE": "A*",
-    "THCPL": "A"
-   },
-   "deadlines": [
-    {
-     "type": "abstract",
-     "label": "Abstract · Mandatory abstract deadline on Jan 20, 2022.",
-     "utc": "2022-01-21T11:59:59Z",
-     "original": "2022-01-20 23:59:59 AoE"
-    },
-    {
-     "type": "paper",
-     "label": "Mandatory abstract deadline on Jan 20, 2022.",
-     "utc": "2022-01-28T11:59:59Z",
-     "original": "2022-01-27 23:59:59 AoE"
     }
    ],
    "source": "ccfddl",
@@ -9591,36 +8122,6 @@
    "note": null
   },
   {
-   "id": "icmla2022",
-   "key": "icmla",
-   "title": "ICMLA",
-   "year": 2022,
-   "full_name": "International Conference on Machine Learning and Applications",
-   "subs": [
-    "ML"
-   ],
-   "link": "https://www.icmla-conference.org/icmla22/",
-   "date": "December 12-14, 2022",
-   "place": "Atlantis Hotel, Bahamas",
-   "ranks": {
-    "CORE": "C"
-   },
-   "deadlines": [
-    {
-     "type": "paper",
-     "label": "Main Conference Papers DDL.",
-     "utc": "2022-07-19T04:59:59Z",
-     "original": "2022-07-18 23:59:59 UTC-5"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
    "id": "icmla2023",
    "key": "icmla",
    "title": "ICMLA",
@@ -9762,39 +8263,6 @@
      "utc": "2027-05-16T06:59:59Z",
      "original": "2027-05-15 23:59:59 PT",
      "status": "verified"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
-   "id": "icmr2022",
-   "key": "icmr",
-   "title": "ICMR",
-   "year": 2022,
-   "full_name": "ACM SIGMM International Conference on Multimedia Retrieval",
-   "subs": [
-    "CV",
-    "IRSM"
-   ],
-   "link": "https://www.icmr2022.org/",
-   "date": "June 27-30, 2022",
-   "place": "Newark, NJ, USA and Online",
-   "ranks": {
-    "CCF": "B",
-    "CORE": "B",
-    "THCPL": "B"
-   },
-   "deadlines": [
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2022-01-31T11:59:59Z",
-     "original": "2022-01-30 23:59:59 AoE"
     }
    ],
    "source": "ccfddl",
@@ -9971,37 +8439,6 @@
    "note": null
   },
   {
-   "id": "iconip2022",
-   "key": "iconip",
-   "title": "ICONIP",
-   "year": 2022,
-   "full_name": "International Conference on Neural Information Processing",
-   "subs": [
-    "ML"
-   ],
-   "link": "https://www.apnns.org/ICONIP2022/",
-   "date": "November 23-26, 2022",
-   "place": "Online",
-   "ranks": {
-    "CCF": "C",
-    "CORE": "B"
-   },
-   "deadlines": [
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2022-07-29T11:59:59Z",
-     "original": "2022-07-28 23:59:59 AoE"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
    "id": "iconip2023",
    "key": "iconip",
    "title": "ICONIP",
@@ -10116,44 +8553,6 @@
      "label": "Paper submission",
      "utc": "2026-06-01T11:59:59Z",
      "original": "2026-05-31 23:59:59 AoE"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
-   "id": "icpr2022",
-   "key": "icpr",
-   "title": "ICPR",
-   "year": 2022,
-   "full_name": "International Conference on Pattern Recognition",
-   "subs": [
-    "CV"
-   ],
-   "link": "https://iapr.org/archives/icpr2022/index.html",
-   "date": "August 22-25, 2022",
-   "place": "Montreal, Canada and Online",
-   "ranks": {
-    "CCF": "C",
-    "CORE": "B",
-    "THCPL": "B"
-   },
-   "deadlines": [
-    {
-     "type": "abstract",
-     "label": "Abstract",
-     "utc": "2022-01-18T11:59:59Z",
-     "original": "2022-01-17 23:59:59 AoE"
-    },
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2022-01-25T11:59:59Z",
-     "original": "2022-01-24 23:59:59 AoE"
     }
    ],
    "source": "ccfddl",
@@ -10297,44 +8696,6 @@
     "THCPL": "B"
    },
    "deadlines": [],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
-   "id": "icra2022",
-   "key": "icra",
-   "title": "ICRA",
-   "year": 2022,
-   "full_name": "IEEE International Conference on Robotics and Automation",
-   "subs": [
-    "RO"
-   ],
-   "link": "https://ewh.ieee.org/soc/ras/conf/fullysponsored/icra/2022/icra2022.org/",
-   "date": "May 24-26, 2022",
-   "place": "Philadelphia (PA), USA (Hybrid)",
-   "ranks": {
-    "CCF": "B",
-    "CORE": "A*",
-    "THCPL": "A"
-   },
-   "deadlines": [
-    {
-     "type": "paper",
-     "label": "RA-L with ICRA option",
-     "utc": "2021-09-10T06:59:59Z",
-     "original": "2021-09-09 23:59:59 UTC-7"
-    },
-    {
-     "type": "paper",
-     "label": "Conference papers",
-     "utc": "2021-09-16T06:59:59Z",
-     "original": "2021-09-15 23:59:59 UTC-7"
-    }
-   ],
    "source": "ccfddl",
    "sources": [
     "ccfddl"
@@ -10506,37 +8867,6 @@
    "note": null
   },
   {
-   "id": "ictai2022",
-   "key": "ictai",
-   "title": "ICTAI",
-   "year": 2022,
-   "full_name": "International Conference on Tools with Artificial Intellignce",
-   "subs": [
-    "MISC"
-   ],
-   "link": "https://ictai.computer.org/2022/",
-   "date": "October 31 - November 2, 2022",
-   "place": "Virtual",
-   "ranks": {
-    "CCF": "C",
-    "CORE": "B"
-   },
-   "deadlines": [
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2022-08-09T11:59:59Z",
-     "original": "2022-08-08 23:59:59 AoE"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
    "id": "ictai2023",
    "key": "ictai",
    "title": "ICTAI",
@@ -10654,34 +8984,6 @@
    "note": null
   },
   {
-   "id": "ictir2022",
-   "key": "ictir",
-   "title": "ICTIR",
-   "year": 2022,
-   "full_name": "International ACM SIGIR Conference on Innovative Concepts and Theories in Information Retrieval",
-   "subs": [
-    "IRSM"
-   ],
-   "link": "https://web.archive.org/web/20220703013506/https://www.ictir2022.org/",
-   "date": "July 11-12, 2022",
-   "place": "Madrid, Spain",
-   "ranks": {},
-   "deadlines": [
-    {
-     "type": "paper",
-     "label": "Extended from April 29",
-     "utc": "2022-05-07T11:59:59Z",
-     "original": "2022-05-06 23:59:59 AoE"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
    "id": "ictir2023",
    "key": "ictir",
    "title": "ICTIR",
@@ -10784,49 +9086,6 @@
      "label": "Paper submission",
      "utc": "2026-04-17T11:59:59Z",
      "original": "2026-04-16 23:59:59 AoE"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
-   "id": "icwsm2022",
-   "key": "icwsm",
-   "title": "ICWSM",
-   "year": 2022,
-   "full_name": "The International AAAI Conference on Web and Social Media",
-   "subs": [
-    "IRSM"
-   ],
-   "link": "https://www.icwsm.org/2022/",
-   "date": "June 7-9, 2022",
-   "place": "Atlanta, GA, USA (Hybrid)",
-   "ranks": {
-    "CCF": "B",
-    "CORE": "A"
-   },
-   "deadlines": [
-    {
-     "type": "paper",
-     "label": "1st Full-paper Deadline",
-     "utc": "2021-05-16T11:59:59Z",
-     "original": "2021-05-15 23:59:59 AoE"
-    },
-    {
-     "type": "paper",
-     "label": "2nd Full-paper Deadline",
-     "utc": "2021-09-16T11:59:59Z",
-     "original": "2021-09-15 23:59:59 AoE"
-    },
-    {
-     "type": "paper",
-     "label": "3rd Full-paper Deadline",
-     "utc": "2022-01-16T11:59:59Z",
-     "original": "2022-01-15 23:59:59 AoE"
     }
    ],
    "source": "ccfddl",
@@ -11053,44 +9312,6 @@
    "note": null
   },
   {
-   "id": "ijcai2022",
-   "key": "ijcai",
-   "title": "IJCAI",
-   "year": 2022,
-   "full_name": "International Joint Conference on Artificial Intelligence",
-   "subs": [
-    "ML"
-   ],
-   "link": "https://ijcai-22.org",
-   "date": "July 25-29, 2022",
-   "place": "Vienna, Austria.",
-   "ranks": {
-    "CCF": "B",
-    "CORE": "A*",
-    "THCPL": "B"
-   },
-   "deadlines": [
-    {
-     "type": "abstract",
-     "label": "Abstract · Abstract: January 7, 23:59 AoE (UTC-12), converted to CET (UTC+1); full paper: January 14, 23:59 CET",
-     "utc": "2022-01-08T11:59:00Z",
-     "original": "2022-01-08 12:59:00 UTC+1"
-    },
-    {
-     "type": "paper",
-     "label": "Abstract: January 7, 23:59 AoE (UTC-12), converted to CET (UTC+1); full paper: January 14, 23:59 CET",
-     "utc": "2022-01-14T22:59:59Z",
-     "original": "2022-01-14 23:59:59 UTC+1"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
    "id": "ijcai2023",
    "key": "ijcai",
    "title": "IJCAI",
@@ -11285,37 +9506,6 @@
    "note": null
   },
   {
-   "id": "ijcb2022",
-   "key": "ijcb",
-   "title": "IJCB",
-   "year": 2022,
-   "full_name": "International Joint Conference on Biometrics",
-   "subs": [
-    "CV"
-   ],
-   "link": "https://iapr.org/archives/ijcb2022/",
-   "date": "October 11-13, 2022",
-   "place": "Abu Dhabi, United Arab Emirates (Hybrid)",
-   "ranks": {
-    "CCF": "C",
-    "CORE": "B"
-   },
-   "deadlines": [
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2022-05-17T06:59:59Z",
-     "original": "2022-05-16 23:59:59 UTC-7"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
    "id": "ijcb2023",
    "key": "ijcb",
    "title": "IJCB",
@@ -11484,42 +9674,6 @@
    "note": null
   },
   {
-   "id": "ijcnlp2022",
-   "key": "ijcnlp",
-   "title": "IJCNLP",
-   "year": 2022,
-   "full_name": "International Joint Conference on Natural Language Processing",
-   "subs": [
-    "NLP"
-   ],
-   "link": "https://www.aacl2022.org/",
-   "date": "November 20-23, 2022",
-   "place": "Online",
-   "ranks": {
-    "CORE": "B"
-   },
-   "deadlines": [
-    {
-     "type": "paper",
-     "label": "Direct submission",
-     "utc": "2022-07-16T11:59:59Z",
-     "original": "2022-07-15 23:59:59 AoE"
-    },
-    {
-     "type": "paper",
-     "label": "Reviewed-paper commitment",
-     "utc": "2022-08-22T11:59:59Z",
-     "original": "2022-08-21 23:59:59 AoE"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
    "id": "ijcnlp2023",
    "key": "ijcnlp",
    "title": "IJCNLP",
@@ -11625,44 +9779,6 @@
      "label": "Reviewed-paper commitment, round 2",
      "utc": "2026-08-26T11:59:59Z",
      "original": "2026-08-25 23:59:59 AoE"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
-   "id": "ijcnn2022",
-   "key": "ijcnn",
-   "title": "IJCNN",
-   "year": 2022,
-   "full_name": "International Joint Conference on Neural Networks",
-   "subs": [
-    "ML"
-   ],
-   "link": "https://wcci2022.org/",
-   "date": "July 19-23, 2022",
-   "place": "Padua, Italy",
-   "ranks": {
-    "CCF": "C",
-    "CORE": "B",
-    "THCPL": "B"
-   },
-   "deadlines": [
-    {
-     "type": "abstract",
-     "label": "Abstract",
-     "utc": "2022-02-01T11:59:59Z",
-     "original": "2022-01-31 23:59:59 AoE"
-    },
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2022-02-15T11:59:59Z",
-     "original": "2022-02-14 23:59:59 AoE"
     }
    ],
    "source": "ccfddl",
@@ -11864,37 +9980,6 @@
    "note": "Endorsed by the Special Interest Group for Natural Language Generation (SIGGEN) of the Association for Computational Linguistics."
   },
   {
-   "id": "interspeech2022",
-   "key": "interspeech",
-   "title": "InterSpeech",
-   "year": 2022,
-   "full_name": "Conference of the International Speech Communication Association",
-   "subs": [
-    "SP"
-   ],
-   "link": "https://www.interspeech2022.org/",
-   "date": "September 19-22, 2022",
-   "place": "Incheon, South Korea and Online",
-   "ranks": {
-    "CCF": "B",
-    "CORE": "A"
-   },
-   "deadlines": [
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2022-03-22T11:59:59Z",
-     "original": "2022-03-21 23:59:59 AoE"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
    "id": "interspeech2023",
    "key": "interspeech",
    "title": "InterSpeech",
@@ -12042,44 +10127,6 @@
      "utc": "2027-02-10T11:59:59Z",
      "original": "2027-02-10 11:59:59 UTC+0",
      "status": "unverified"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
-   "id": "iros2022",
-   "key": "iros",
-   "title": "IROS",
-   "year": 2022,
-   "full_name": "IEEE/RSJ International Conference on Intelligent Robots and Systems",
-   "subs": [
-    "RO"
-   ],
-   "link": "https://iros2022.org/",
-   "date": "October 23-26, 2022",
-   "place": "Kyoto, Japan (Hybrid)",
-   "ranks": {
-    "CCF": "C",
-    "CORE": "A",
-    "THCPL": "B"
-   },
-   "deadlines": [
-    {
-     "type": "paper",
-     "label": "RA-L with IROS option",
-     "utc": "2022-02-25T07:59:59Z",
-     "original": "2022-02-24 23:59:59 UTC-8"
-    },
-    {
-     "type": "paper",
-     "label": "Conference papers",
-     "utc": "2022-03-02T07:59:59Z",
-     "original": "2022-03-01 23:59:59 UTC-8"
     }
    ],
    "source": "ccfddl",
@@ -12259,36 +10306,6 @@
    "note": null
   },
   {
-   "id": "ismb2022",
-   "key": "ismb",
-   "title": "ISMB",
-   "year": 2022,
-   "full_name": "International Conference on Intelligent Systems for Molecular Biology",
-   "subs": [
-    "MISC"
-   ],
-   "link": "https://www.iscb.org/ismb2022/",
-   "date": "July 10-14, 2022",
-   "place": "Madison, WI, USA (Hybrid)",
-   "ranks": {
-    "CCF": "B"
-   },
-   "deadlines": [
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2022-01-14T11:59:59Z",
-     "original": "2022-01-13 23:59:59 AoE"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
    "id": "ismb2023",
    "key": "ismb",
    "title": "ISMB",
@@ -12430,45 +10447,6 @@
      "utc": "2027-01-15T11:59:00Z",
      "original": "2027-01-14 23:59:00 AoE",
      "status": "verified"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
-   "id": "iswc2022",
-   "key": "iswc",
-   "title": "ISWC",
-   "year": 2022,
-   "full_name": "International Semantic Web Conference",
-   "subs": [
-    "KR",
-    "IRSM"
-   ],
-   "link": "https://iswc2022.semanticweb.org/",
-   "date": "October 25-27, 2022",
-   "place": "Online",
-   "ranks": {
-    "CCF": "B",
-    "CORE": "A",
-    "THCPL": "B"
-   },
-   "deadlines": [
-    {
-     "type": "abstract",
-     "label": "Abstract",
-     "utc": "2022-04-29T11:59:59Z",
-     "original": "2022-04-28 23:59:59 AoE"
-    },
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2022-05-06T11:59:59Z",
-     "original": "2022-05-05 23:59:59 AoE"
     }
    ],
    "source": "ccfddl",
@@ -12661,44 +10639,6 @@
    "note": null
   },
   {
-   "id": "iui2022",
-   "key": "iui",
-   "title": "IUI",
-   "year": 2022,
-   "full_name": "ACM Conference on Intelligent User Interfaces",
-   "subs": [
-    "HCI"
-   ],
-   "link": "https://iui.acm.org/2022/",
-   "date": "March 22-25, 2022",
-   "place": "Virtual",
-   "ranks": {
-    "CCF": "B",
-    "CORE": "A",
-    "THCPL": "B"
-   },
-   "deadlines": [
-    {
-     "type": "abstract",
-     "label": "Abstract",
-     "utc": "2021-10-02T11:59:59Z",
-     "original": "2021-10-01 23:59:59 AoE"
-    },
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2021-10-09T11:59:59Z",
-     "original": "2021-10-08 23:59:59 AoE"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
    "id": "iui2023",
    "key": "iui",
    "title": "IUI",
@@ -12880,38 +10820,6 @@
      "label": "Paper submission",
      "utc": "2026-08-21T11:59:59Z",
      "original": "2026-08-20 23:59:59 AoE"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
-   "id": "kdd2022",
-   "key": "kdd",
-   "title": "SIGKDD",
-   "year": 2022,
-   "full_name": "ACM Knowledge Discovery and Data Mining",
-   "subs": [
-    "DM"
-   ],
-   "link": "https://www.kdd.org/kdd2022/",
-   "date": "August 15-18, 2022",
-   "place": "Washington DC Convention Center, USA",
-   "ranks": {
-    "CCF": "A",
-    "CORE": "A*",
-    "THCPL": "A"
-   },
-   "deadlines": [
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2022-02-11T11:59:59Z",
-     "original": "2022-02-10 23:59:59 AoE"
     }
    ],
    "source": "ccfddl",
@@ -13146,43 +11054,6 @@
    "note": null
   },
   {
-   "id": "kr2022",
-   "key": "kr",
-   "title": "KR",
-   "year": 2022,
-   "full_name": "International Conference on Principles of Knowledge Representation and Reasoning",
-   "subs": [
-    "KR"
-   ],
-   "link": "https://kr.org/KR2022/",
-   "date": "August 2-5, 2022",
-   "place": "Haifa, Israel",
-   "ranks": {
-    "CCF": "B",
-    "CORE": "A*"
-   },
-   "deadlines": [
-    {
-     "type": "abstract",
-     "label": "Abstract",
-     "utc": "2022-02-03T11:59:59Z",
-     "original": "2022-02-02 23:59:59 AoE"
-    },
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2022-02-12T11:59:59Z",
-     "original": "2022-02-11 23:59:59 AoE"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
    "id": "kr2023",
    "key": "kr",
    "title": "KR",
@@ -13370,37 +11241,6 @@
    "note": null
   },
   {
-   "id": "ksem2022",
-   "key": "ksem",
-   "title": "KSEM",
-   "year": 2022,
-   "full_name": "International Conference on Knowledge Science, Engineering and Management",
-   "subs": [
-    "KR"
-   ],
-   "link": "https://ksem22.smart-conf.net/",
-   "date": "August 6-8, 2022",
-   "place": "Online",
-   "ranks": {
-    "CCF": "C",
-    "CORE": "C"
-   },
-   "deadlines": [
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2022-04-26T11:59:59Z",
-     "original": "2022-04-25 23:59:59 AoE"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
    "id": "ksem2023",
    "key": "ksem",
    "title": "KSEM",
@@ -13516,34 +11356,6 @@
      "label": "Paper submission",
      "utc": "2026-03-01T11:59:59Z",
      "original": "2026-02-28 23:59:59 AoE"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
-   "id": "log2022",
-   "key": "log",
-   "title": "LOG",
-   "year": 2022,
-   "full_name": "Learning on Graphs Conference",
-   "subs": [
-    "ML"
-   ],
-   "link": "https://proceedings.mlr.press/v198/",
-   "date": "December 9-12, 2022",
-   "place": "Online",
-   "ranks": {},
-   "deadlines": [
-    {
-     "type": "abstract",
-     "label": "Abstract · Full-paper cutoff unresolved",
-     "utc": "2022-09-10T12:00:00Z",
-     "original": "2022-09-10 00:00:00 AoE"
     }
    ],
    "source": "ccfddl",
@@ -13688,44 +11500,6 @@
    "source": "huggingface",
    "sources": [
     "huggingface"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
-   "id": "miccai2022",
-   "key": "miccai",
-   "title": "MICCAI",
-   "year": 2022,
-   "full_name": "International Conference on Medical Image Computing and Computer Assisted Intervention",
-   "subs": [
-    "CV"
-   ],
-   "link": "https://conferences.miccai.org/2022/en/",
-   "date": "September 19-21, 2022",
-   "place": "Singapore (Hybrid)",
-   "ranks": {
-    "CCF": "B",
-    "CORE": "A",
-    "THCPL": "B"
-   },
-   "deadlines": [
-    {
-     "type": "abstract",
-     "label": "Abstract",
-     "utc": "2022-02-16T07:59:59Z",
-     "original": "2022-02-15 23:59:59 UTC-8"
-    },
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2022-03-02T07:59:59Z",
-     "original": "2022-03-01 23:59:59 UTC-8"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
    ],
    "conflict": false,
    "note": null
@@ -13949,34 +11723,6 @@
    "note": null
   },
   {
-   "id": "mlsys2022",
-   "key": "mlsys",
-   "title": "MLSys",
-   "year": 2022,
-   "full_name": "Conference on Machine Learning and Systems",
-   "subs": [
-    "ML"
-   ],
-   "link": "https://mlsys.org/Conferences/2022",
-   "date": "August 29-31, 2022",
-   "place": "Santa Clara, USA",
-   "ranks": {},
-   "deadlines": [
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2021-10-15T20:00:00Z",
-     "original": "2021-10-15 20:00:00 UTC"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
    "id": "mlsys2023",
    "key": "mlsys",
    "title": "MLSys",
@@ -14110,44 +11856,6 @@
    "note": null
   },
   {
-   "id": "naacl2022",
-   "key": "naacl",
-   "title": "NAACL",
-   "year": 2022,
-   "full_name": "The Annual Conference of the North American Chapter of the Association for Computational Linguistics",
-   "subs": [
-    "NLP"
-   ],
-   "link": "https://2022.naacl.org/",
-   "date": "July 11-13, 2022",
-   "place": "Seattle, Washington, USA (Hybrid)",
-   "ranks": {
-    "CCF": "B",
-    "CORE": "A",
-    "THCPL": "B"
-   },
-   "deadlines": [
-    {
-     "type": "paper",
-     "label": "ARR January cycle",
-     "utc": "2022-01-16T11:59:59Z",
-     "original": "2022-01-15 23:59:59 AoE"
-    },
-    {
-     "type": "paper",
-     "label": "Commitment deadline for papers reviewed by ARR",
-     "utc": "2022-03-07T11:59:59Z",
-     "original": "2022-03-06 23:59:59 AoE"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
    "id": "naacl2024",
    "key": "naacl",
    "title": "NAACL",
@@ -14262,44 +11970,6 @@
    ],
    "conflict": false,
    "note": "All submissions must be done through ARR. More info <a href='https://2027.naacl.org/'>here</a>."
-  },
-  {
-   "id": "neurips2022",
-   "key": "neurips",
-   "title": "NeurIPS",
-   "year": 2022,
-   "full_name": "Conference on Neural Information Processing Systems",
-   "subs": [
-    "ML"
-   ],
-   "link": "https://neurips.cc/Conferences/2022",
-   "date": "November 28-December 1 (In-person) and December 6-8 (Virtual), 2022",
-   "place": "New Orleans, Louisiana, USA (Hybrid)",
-   "ranks": {
-    "CCF": "A",
-    "CORE": "A*",
-    "THCPL": "A"
-   },
-   "deadlines": [
-    {
-     "type": "abstract",
-     "label": "Abstract",
-     "utc": "2022-05-16T20:00:00Z",
-     "original": "2022-05-16 20:00:00 UTC+0"
-    },
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2022-05-19T20:00:00Z",
-     "original": "2022-05-19 20:00:00 UTC+0"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
   },
   {
    "id": "neurips2023",
@@ -14456,36 +12126,6 @@
    "note": null
   },
   {
-   "id": "nlpcc2022",
-   "key": "nlpcc",
-   "title": "NLPCC",
-   "year": 2022,
-   "full_name": "CCF International Conference on Natural Language Processing and Chinese Computing",
-   "subs": [
-    "NLP"
-   ],
-   "link": "http://tcci.ccf.org.cn/conference/2022/",
-   "date": "September 24-25, 2022",
-   "place": "Guilin, China",
-   "ranks": {
-    "CCF": "C"
-   },
-   "deadlines": [
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2022-05-13T15:59:59Z",
-     "original": "2022-05-13 23:59:59 UTC+8"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
    "id": "nlpcc2023",
    "key": "nlpcc",
    "title": "NLPCC",
@@ -14596,37 +12236,6 @@
      "label": "Notification expected to be unchanged",
      "utc": "2026-06-20T15:59:59Z",
      "original": "2026-06-20 23:59:59 UTC+8"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
-   "id": "pakdd2022",
-   "key": "pakdd",
-   "title": "PAKDD",
-   "year": 2022,
-   "full_name": "Pacific-Asia Conference on Knowledge Discovery and Data Mining",
-   "subs": [
-    "DM"
-   ],
-   "link": "https://www.pakdd.net/",
-   "date": "May 17-19, 2022",
-   "place": "Chengdu, China / Online",
-   "ranks": {
-    "CCF": "C",
-    "CORE": "B"
-   },
-   "deadlines": [
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2021-11-16T07:59:59Z",
-     "original": "2021-11-15 23:59:59 UTC-8"
     }
    ],
    "source": "ccfddl",
@@ -14792,37 +12401,6 @@
    "note": null
   },
   {
-   "id": "ppsn2022",
-   "key": "ppsn",
-   "title": "PPSN",
-   "year": 2022,
-   "full_name": "International Conference on Parallel Problem Solving From Nature",
-   "subs": [
-    "MISC"
-   ],
-   "link": "https://easychair.org/cfp/PPSN2022",
-   "date": "September 12-14, 2022",
-   "place": "Dortmund, Germany",
-   "ranks": {
-    "CCF": "B",
-    "CORE": "A"
-   },
-   "deadlines": [
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2022-04-14T11:59:59Z",
-     "original": "2022-04-13 23:59:59 AoE"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
    "id": "ppsn2024",
    "key": "ppsn",
    "title": "PPSN",
@@ -14875,37 +12453,6 @@
      "label": "Paper submission",
      "utc": "2026-03-29T11:59:59Z",
      "original": "2026-03-28 23:59:59 AoE"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
-   "id": "pricai2022",
-   "key": "pricai",
-   "title": "PRICAI",
-   "year": 2022,
-   "full_name": "Pacific Rim International Conference on Artificial Intelligence",
-   "subs": [
-    "ML"
-   ],
-   "link": "https://2022.pricai.org/",
-   "date": "November 11-13, 2022",
-   "place": "Shanghai, China (Hybrid)",
-   "ranks": {
-    "CCF": "C",
-    "CORE": "B"
-   },
-   "deadlines": [
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2022-06-30T11:59:59Z",
-     "original": "2022-06-29 23:59:59 AoE"
     }
    ],
    "source": "ccfddl",
@@ -15040,34 +12587,6 @@
    "note": null
   },
   {
-   "id": "probml2022",
-   "key": "probml",
-   "title": "ProbML",
-   "year": 2022,
-   "full_name": "Symposium on Probabilistic Machine Learning",
-   "subs": [
-    "ML"
-   ],
-   "link": "https://probml.cc/archives/2022/index.html",
-   "date": "February 1-2, 2022",
-   "place": "Virtual",
-   "ranks": {},
-   "deadlines": [
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2021-11-20T11:59:59Z",
-     "original": "2021-11-19 23:59:59 AoE"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
    "id": "probml2023",
    "key": "probml",
    "title": "ProbML",
@@ -15170,44 +12689,6 @@
      "label": "Paper submission",
      "utc": "2026-03-21T11:59:59Z",
      "original": "2026-03-20 23:59:59 AoE"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
-   "id": "recomb2022",
-   "key": "recomb",
-   "title": "RECOMB",
-   "year": 2022,
-   "full_name": "International Conference on Research inComputational Molecular Biology",
-   "subs": [
-    "MISC"
-   ],
-   "link": "https://recomb.org/recomb2022/",
-   "date": "May 22-25, 2022",
-   "place": "La Jolla, CA, USA",
-   "ranks": {
-    "CCF": "B",
-    "CORE": "B",
-    "THCPL": "A"
-   },
-   "deadlines": [
-    {
-     "type": "abstract",
-     "label": "Abstract",
-     "utc": "2021-11-05T11:59:59Z",
-     "original": "2021-11-04 23:59:59 AoE"
-    },
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2021-11-05T11:59:59Z",
-     "original": "2021-11-04 23:59:59 AoE"
     }
    ],
    "source": "ccfddl",
@@ -15398,44 +12879,6 @@
      "label": "Paper submission",
      "utc": "2026-11-05T11:59:59Z",
      "original": "2026-11-04 23:59:59 AoE"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
-   "id": "recsys2022",
-   "key": "recsys",
-   "title": "RecSys",
-   "year": 2022,
-   "full_name": "ACM Conference on Recommender Systems",
-   "subs": [
-    "IRSM"
-   ],
-   "link": "https://recsys.acm.org/recsys22/",
-   "date": "September 19-21, 2022",
-   "place": "Seattle, WA, USA (with remote attendance)",
-   "ranks": {
-    "CCF": "B",
-    "CORE": "A",
-    "THCPL": "B"
-   },
-   "deadlines": [
-    {
-     "type": "abstract",
-     "label": "Abstract",
-     "utc": "2022-04-27T11:59:59Z",
-     "original": "2022-04-26 23:59:59 AoE"
-    },
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2022-05-04T11:59:59Z",
-     "original": "2022-05-03 23:59:59 AoE"
     }
    ],
    "source": "ccfddl",
@@ -15706,30 +13149,6 @@
    "note": "Mandatory abstract deadline on Mar 1, 2026."
   },
   {
-   "id": "rss2022",
-   "key": "rss",
-   "title": "RSS",
-   "year": 2022,
-   "full_name": "Robotics Science and Systems",
-   "subs": [
-    "RO"
-   ],
-   "link": "https://roboticsconference.org/2022/",
-   "date": "June 27 - July 1, 2022",
-   "place": "New York City, USA (Hybrid)",
-   "ranks": {
-    "CORE": "A*",
-    "THCPL": "A"
-   },
-   "deadlines": [],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
    "id": "rss2023",
    "key": "rss",
    "title": "RSS",
@@ -15899,42 +13318,6 @@
    "note": null
   },
   {
-   "id": "rulemlrr2022",
-   "key": "rulemlrr",
-   "title": "RuleML+RR",
-   "year": 2022,
-   "full_name": "International Joint Conference on Rules and Reasoning",
-   "subs": [
-    "KR"
-   ],
-   "link": "https://2022.declarativeai.net/events/ruleml-rr/ruleml-rr-cfp",
-   "date": "September 26-28, 2022",
-   "place": "Virtual",
-   "ranks": {
-    "CORE": "B"
-   },
-   "deadlines": [
-    {
-     "type": "abstract",
-     "label": "Abstract · Regular papers",
-     "utc": "2022-06-20T11:59:59Z",
-     "original": "2022-06-19 23:59:59 AoE"
-    },
-    {
-     "type": "paper",
-     "label": "Regular papers",
-     "utc": "2022-06-24T11:59:59Z",
-     "original": "2022-06-23 23:59:59 AoE"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
    "id": "rulemlrr2023",
    "key": "rulemlrr",
    "title": "RuleML+RR",
@@ -16078,38 +13461,6 @@
    ],
    "conflict": false,
    "note": "Part of \"Declarative AI: Rules, Reasoning, Decisions, and Explanations\". Proceedings published by Springer LNCS. Long papers: up to 15 pages (excluding references) + 2 pages for references; Short papers: up to 8 pages (excluding references) + 1 page for references. Notification: June 26, 2026 (AoE)."
-  },
-  {
-   "id": "sdm2022",
-   "key": "sdm",
-   "title": "SDM",
-   "year": 2022,
-   "full_name": "SIAM International Conference on Data Mining",
-   "subs": [
-    "DM"
-   ],
-   "link": "https://www.siam.org/conferences-events/past-event-archive/sdm22/",
-   "date": "April 28-30, 2022",
-   "place": "Online",
-   "ranks": {
-    "CCF": "B",
-    "CORE": "A",
-    "THCPL": "B"
-   },
-   "deadlines": [
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2021-10-13T06:59:59Z",
-     "original": "2021-10-12 23:59:59 UTC-7"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
   },
   {
    "id": "sdm2023",
@@ -16287,44 +13638,6 @@
    "source": "huggingface",
    "sources": [
     "huggingface"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
-   "id": "siggraph2022",
-   "key": "siggraph",
-   "title": "ACM SIGGRAPH",
-   "year": 2022,
-   "full_name": "ACM SIGGRAPH Annual Conference",
-   "subs": [
-    "CV"
-   ],
-   "link": "https://s2022.siggraph.org/",
-   "date": "August 8-11, 2022",
-   "place": "Vancouver",
-   "ranks": {
-    "CCF": "A",
-    "CORE": "A*",
-    "THCPL": "A"
-   },
-   "deadlines": [
-    {
-     "type": "abstract",
-     "label": "Abstract · Registration / full paper",
-     "utc": "2022-01-26T22:00:00Z",
-     "original": "2022-01-26 22:00:00 UTC+0"
-    },
-    {
-     "type": "paper",
-     "label": "Registration / full paper",
-     "utc": "2022-01-27T22:00:00Z",
-     "original": "2022-01-27 22:00:00 UTC+0"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
    ],
    "conflict": false,
    "note": null
@@ -16603,42 +13916,6 @@
    "note": null
   },
   {
-   "id": "siggraphasia2022",
-   "key": "siggraphasia",
-   "title": "ACM SIGGRAPH ASIA",
-   "year": 2022,
-   "full_name": "ACM SIGGRAPH Annual Conference in Asia",
-   "subs": [
-    "CV"
-   ],
-   "link": "https://sa2022.siggraph.org/",
-   "date": "December 6-9, 2022",
-   "place": "EXCO, Daegu, South Korea",
-   "ranks": {
-    "CORE": "A*"
-   },
-   "deadlines": [
-    {
-     "type": "abstract",
-     "label": "Abstract · Registration / full paper",
-     "utc": "2022-05-20T11:59:59Z",
-     "original": "2022-05-19 23:59:59 AoE"
-    },
-    {
-     "type": "paper",
-     "label": "Registration / full paper",
-     "utc": "2022-05-21T11:59:59Z",
-     "original": "2022-05-20 23:59:59 AoE"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
    "id": "siggraphasia2023",
    "key": "siggraphasia",
    "title": "ACM SIGGRAPH ASIA",
@@ -16798,44 +14075,6 @@
     "CORE": "A*"
    },
    "deadlines": [],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
-   "id": "sigir2022",
-   "key": "sigir",
-   "title": "SIGIR",
-   "year": 2022,
-   "full_name": "International Conference on Research on Development in Information Retrieval",
-   "subs": [
-    "IRSM"
-   ],
-   "link": "https://sigir.org/sigir2022/",
-   "date": "July 7 (online) and July 12-14, 2022",
-   "place": "Madrid / Online",
-   "ranks": {
-    "CCF": "A",
-    "CORE": "A*",
-    "THCPL": "A"
-   },
-   "deadlines": [
-    {
-     "type": "abstract",
-     "label": "Abstract",
-     "utc": "2022-01-22T11:59:59Z",
-     "original": "2022-01-21 23:59:59 AoE"
-    },
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2022-01-29T11:59:59Z",
-     "original": "2022-01-28 23:59:59 AoE"
-    }
-   ],
    "source": "ccfddl",
    "sources": [
     "ccfddl"
@@ -17037,36 +14276,6 @@
    "note": null
   },
   {
-   "id": "slt2022",
-   "key": "slt",
-   "title": "SLT",
-   "year": 2022,
-   "full_name": "IEEE Spoken Language Technology (SLT) Workshop",
-   "subs": [
-    "SP"
-   ],
-   "link": "https://www.slt2022.signalprocessingsociety.org/SLT%202022/slt2022.org/index.html",
-   "date": "January 9-12, 2023",
-   "place": "Doha, Qatar",
-   "ranks": {
-    "CCF": "C"
-   },
-   "deadlines": [
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2022-07-16T11:59:59Z",
-     "original": "2022-07-15 23:59:59 AoE"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
    "id": "slt2024",
    "key": "slt",
    "title": "SLT",
@@ -17123,38 +14332,6 @@
      "label": "Abstract registration / full paper",
      "utc": "2026-07-02T11:59:59Z",
      "original": "2026-07-01 23:59:59 AoE"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
-   "id": "uai2022",
-   "key": "uai",
-   "title": "UAI",
-   "year": 2022,
-   "full_name": "Conference on Uncertainty in Artificial Intelligence",
-   "subs": [
-    "ML"
-   ],
-   "link": "https://www.auai.org/uai2022/",
-   "date": "August 2-4, 2022",
-   "place": "Eindhoven, Netherlands (Hybrid)",
-   "ranks": {
-    "CCF": "B",
-    "CORE": "A",
-    "THCPL": "B"
-   },
-   "deadlines": [
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2022-02-26T11:59:59Z",
-     "original": "2022-02-25 23:59:59 AoE"
     }
    ],
    "source": "ccfddl",
@@ -17320,30 +14497,6 @@
      "status": "verified"
     }
    ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
-   "id": "ubicompiswc2022",
-   "key": "ubicompiswc",
-   "title": "UbiComp/ISWC",
-   "year": 2022,
-   "full_name": "ACM International Joint Conference on Pervasive and Ubiquitous Computing",
-   "subs": [
-    "HCI"
-   ],
-   "link": "https://www.ubicomp.org/ubicomp2022/",
-   "date": "September 12-14, 2022",
-   "place": "Atlanta, USA and Cambridge, UK",
-   "ranks": {
-    "CCF": "A",
-    "THCPL": "A"
-   },
-   "deadlines": [],
    "source": "ccfddl",
    "sources": [
     "ccfddl"
@@ -17542,44 +14695,6 @@
    "note": null
   },
   {
-   "id": "uist2022",
-   "key": "uist",
-   "title": "UIST",
-   "year": 2022,
-   "full_name": "ACM Symposium on User Interface Software and Technology",
-   "subs": [
-    "HCI"
-   ],
-   "link": "https://uist.acm.org/uist2022/",
-   "date": "October 31 - November 2, 2022",
-   "place": "Bend, Oregon, USA",
-   "ranks": {
-    "CCF": "A",
-    "CORE": "A*",
-    "THCPL": "A"
-   },
-   "deadlines": [
-    {
-     "type": "abstract",
-     "label": "Abstract",
-     "utc": "2022-04-01T00:00:00Z",
-     "original": "2022-03-31 17:00:00 PT"
-    },
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2022-04-08T00:00:00Z",
-     "original": "2022-04-07 17:00:00 PT"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
    "id": "uist2023",
    "key": "uist",
    "title": "UIST",
@@ -17762,42 +14877,6 @@
      "utc": "2027-04-08T11:59:59Z",
      "original": "2027-04-07 23:59:59 AoE",
      "status": "verified"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
-   "id": "wacv2022",
-   "key": "wacv",
-   "title": "WACV",
-   "year": 2022,
-   "full_name": "IEEE/CVF Winter Conference on Applications of Computer Vision",
-   "subs": [
-    "CV"
-   ],
-   "link": "https://wacv2022.thecvf.com/",
-   "date": "January 5-7, 2022",
-   "place": "Waikoloa, Hawaii, USA (Hybrid)",
-   "ranks": {
-    "CORE": "A"
-   },
-   "deadlines": [
-    {
-     "type": "paper",
-     "label": "First round",
-     "utc": "2021-06-10T06:59:59Z",
-     "original": "2021-06-09 23:59:59 UTC-7"
-    },
-    {
-     "type": "paper",
-     "label": "Second round",
-     "utc": "2021-08-19T06:59:59Z",
-     "original": "2021-08-18 23:59:59 UTC-7"
     }
    ],
    "source": "ccfddl",
@@ -18039,39 +15118,6 @@
    "note": null
   },
   {
-   "id": "wsdm2022",
-   "key": "wsdm",
-   "title": "WSDM",
-   "year": 2022,
-   "full_name": "International Conference on Web Search and Data Mining",
-   "subs": [
-    "DM",
-    "IRSM"
-   ],
-   "link": "https://www.wsdm-conference.org/2022/",
-   "date": "February 22-24, 2022",
-   "place": "Online",
-   "ranks": {
-    "CCF": "B",
-    "CORE": "A",
-    "THCPL": "A"
-   },
-   "deadlines": [
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2021-08-14T11:59:59Z",
-     "original": "2021-08-13 23:59:59 AoE"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
    "id": "wsdm2023",
    "key": "wsdm",
    "title": "WSDM",
@@ -18271,45 +15317,6 @@
    "sources": [
     "ccfddl",
     "huggingface"
-   ],
-   "conflict": false,
-   "note": null
-  },
-  {
-   "id": "www2022",
-   "key": "www",
-   "title": "WWW",
-   "year": 2022,
-   "full_name": "International World Wide Web Conferences",
-   "subs": [
-    "IRSM",
-    "DM"
-   ],
-   "link": "https://www2022.thewebconf.org/",
-   "date": "April 27-29, 2022",
-   "place": "Virtual",
-   "ranks": {
-    "CCF": "A",
-    "CORE": "A*",
-    "THCPL": "A"
-   },
-   "deadlines": [
-    {
-     "type": "abstract",
-     "label": "Abstract",
-     "utc": "2021-10-15T11:59:59Z",
-     "original": "2021-10-14 23:59:59 AoE"
-    },
-    {
-     "type": "paper",
-     "label": "Paper submission",
-     "utc": "2021-10-22T11:59:59Z",
-     "original": "2021-10-21 23:59:59 AoE"
-    }
-   ],
-   "source": "ccfddl",
-   "sources": [
-    "ccfddl"
    ],
    "conflict": false,
    "note": null
